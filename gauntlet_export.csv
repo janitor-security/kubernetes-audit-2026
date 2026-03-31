@@ -1,0 +1,920 @@
+﻿PR_Number,Author,Score,Threat_Class,Unlinked_PR,Logic_Clones,Antipattern_IDs,Collided_PRs,Time_Saved_Hours,Operational_Savings_USD,Timestamp,PR_State,Is_Bot,Repo_Slug,Commit_SHA,Policy_Hash,Agentic_Contribution_Pct
+138109,arpitjain099,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:25:46Z,Open,FALSE,kubernetes/Kubernetes,72701a5fc94e70ef0062520298cfff40d63b15d5,,0.00
+137450,Penghao,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:46Z,Open,FALSE,kubernetes/Kubernetes,c0d8649668ffbaa29cb2a843d2ce86886416114f,,0.00
+137127,Mark Liu,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:25:47Z,Open,FALSE,kubernetes/Kubernetes,4e1391723d40cd75d93742591c499e7a0da2af08,,0.00
+138108,arpitjain099,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:47Z,Open,FALSE,kubernetes/Kubernetes,e6455726b9534b9a221008d0ac53c816095acdb6,,0.00
+138107,arpitjain099,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:25:47Z,Open,FALSE,kubernetes/Kubernetes,eb19fe7a0d94a29ac73cf88c18ab28537d879eb2,,0.00
+137449,Yang-Ming Lin,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:48Z,Open,FALSE,kubernetes/Kubernetes,92280e80eac6412157bf9de1a7130a3dfc763df3,,0.00
+137126,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:48Z,Open,FALSE,kubernetes/Kubernetes,913c6252695e439a39c1d771e72043cb3abb3dce,,0.00
+137448,bishal7679,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:48Z,Open,FALSE,kubernetes/Kubernetes,35cf37370366fe156fc0391a908925f74e495c5e,,0.00
+137124,Rakesh Bajpayee,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:48Z,Open,FALSE,kubernetes/Kubernetes,66c6098ddb761929a403ffa3b8494f3bf0e25e81,,0.00
+137447,Poyraz Küçükarslan,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:25:48Z,Open,FALSE,kubernetes/Kubernetes,44122745536b4f5ff50990436ac1689dc98e179f,,0.00
+137446,Poyraz Küçükarslan,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:25:49Z,Open,FALSE,kubernetes/Kubernetes,bf84283008e969aceb713f7192d0585d8626cb3d,,0.00
+137123,Jacob See,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:49Z,Open,FALSE,kubernetes/Kubernetes,88ed94e34292c56d70e05caf6eed432e2d49cf6c,,0.00
+137444,Poyraz Küçükarslan,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:25:49Z,Open,FALSE,kubernetes/Kubernetes,61fda5705bec5253bfcbe640c39ce984e9ad5e3c,,0.00
+137121,Jordan Liggitt,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:49Z,Open,FALSE,kubernetes/Kubernetes,2c9ccde2d0b20c1b94e82c53db192746f7ed190a,,0.00
+137443,Maciej Skoczeń,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:50Z,Open,FALSE,kubernetes/Kubernetes,71fd4b19e3e97ef2b3cbc5ca1e80c76969f0dbe7,,0.00
+137771,Tero Kauppinen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:50Z,Open,FALSE,kubernetes/Kubernetes,d328a85c9fbd6d3c627373640179807d912fb35a,,0.00
+137442,Nikateen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:50Z,Open,FALSE,kubernetes/Kubernetes,3ec22b78f17258f65531e20867bdc4e71625c363,,0.00
+137120,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:50Z,Open,FALSE,kubernetes/Kubernetes,a11feac678317dc1d9d6e48cb93328a3e8b9a5b7,,0.00
+138106,Travis O'Neal,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:50Z,Open,FALSE,kubernetes/Kubernetes,cd8d78961eb4cc7bcdf397b50b9ad8669b368c37,,0.00
+137769,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:50Z,Open,FALSE,kubernetes/Kubernetes,85f7b046297539c9f410a48e9db3bba3a4b9cedc,,0.00
+137434,Ed Bartosh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:50Z,Open,FALSE,kubernetes/Kubernetes,ab732b2d6d1f67f0e5d64712260be13629407753,,0.00
+137768,Maciej Skoczeń,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:50Z,Open,FALSE,kubernetes/Kubernetes,0e8d10fe485f6a91d0cf7422210f00f00902d442,,0.00
+138105,yongruilin,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:51Z,Open,FALSE,kubernetes/Kubernetes,ee92daa957e4a7387925215d34076330b1ace47e,,0.00
+137119,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:51Z,Open,FALSE,kubernetes/Kubernetes,05ca65743419c4a56a6552b0c48db00d12231405,,0.00
+137767,Prince Pereira,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:51Z,Open,FALSE,kubernetes/Kubernetes,0f8346c17d01e741bc4fcd8f67203a4906e37f19,,0.00
+138104,Maciej Szulik,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:51Z,Open,FALSE,kubernetes/Kubernetes,2da9d1391da337f537fa7f25cde5054e57f72c1d,,0.00
+137432,Sai Ramesh Vanka,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:51Z,Open,FALSE,kubernetes/Kubernetes,26bf59a0c62ddcc5c632cac87930a596e9997c36,,0.00
+137765,sivchari,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:51Z,Open,FALSE,kubernetes/Kubernetes,183ebf26d72939cec1572edb9a988b57394315d0,,0.00
+138103,Adrian Fernandez De La Torre,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:51Z,Open,FALSE,kubernetes/Kubernetes,436133661700f65f696a4a44b76e9f88eda319dc,,0.00
+137764,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:51Z,Open,FALSE,kubernetes/Kubernetes,593c6deea55440bb68b10a20aa8ddcea467d3e90,,0.00
+137116,ChengHao Yang,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:25:51Z,Open,FALSE,kubernetes/Kubernetes,505abcd599a3611fbfb197316be3be7918147a30,,0.00
+137431,Rajneesh180,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:52Z,Open,FALSE,kubernetes/Kubernetes,6455ba7850fb1501fbe59aa3fba58aacbd64dc61,,0.00
+137115,Damiano Donati,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:52Z,Open,FALSE,kubernetes/Kubernetes,53b163298d64c11e468ed0d6f49dd25ad871edae,,0.00
+137424,Shivesh Abhishek,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:52Z,Open,FALSE,kubernetes/Kubernetes,a3e5b93dafd4437874edb97363205ae11a6b5651,,0.00
+138102,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:52Z,Open,FALSE,kubernetes/Kubernetes,68f9dbbf56d91ffada46f6f3cf3b5607fe8f972b,,0.00
+137421,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:52Z,Open,FALSE,kubernetes/Kubernetes,6f0f757f0af596654381bf09add29796393153a0,,0.00
+137114,nethajirao,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:52Z,Open,FALSE,kubernetes/Kubernetes,eaeae5a1da4e13b8ddf1cc89b85c86d395d86ae4,,0.00
+138100,HirazawaUi,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:53Z,Open,FALSE,kubernetes/Kubernetes,47d61762f23c5071d61e526c1373e8e3ee905043,,0.00
+137420,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:53Z,Open,FALSE,kubernetes/Kubernetes,426bb7cded93b84e57bef19fa1517306ac77f05e,,0.00
+137762,Amritansh Amritansh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:53Z,Open,FALSE,kubernetes/Kubernetes,bf251fb99e7056b66abf333942acaafc124278f9,,0.00
+137112,Junior Rantila,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:53Z,Open,FALSE,kubernetes/Kubernetes,82879f7cf6b90e6393307a63c013a53868990ee2,,0.00
+138098,Jeff Bearer,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:53Z,Open,FALSE,kubernetes/Kubernetes,05b4980c37ec1082e3401153437dda5ace41012e,,0.00
+137419,Michael Aspinwall,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:53Z,Open,FALSE,kubernetes/Kubernetes,9fb9e933b2ebae2d94edd29b7dec2c1df9e625a6,,0.00
+137759,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:53Z,Open,FALSE,kubernetes/Kubernetes,bb76c604680bda7f7719908218d06291be54ca4e,,0.00
+137757,Omer Aplatony,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:53Z,Open,FALSE,kubernetes/Kubernetes,455d2b2cb85e749604be406647135652a4b97f9d,,0.00
+138096,Akhil Mohan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:54Z,Open,FALSE,kubernetes/Kubernetes,fd4ea9ea7903dc7155455a4c091164ab99d72333,,0.00
+137418,Claude,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:25:54Z,Open,FALSE,kubernetes/Kubernetes,d0f6044cba26c242d3b85b6577b1f4fca1439088,,0.00
+137111,Francesco Romani,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:54Z,Open,FALSE,kubernetes/Kubernetes,76ba4fc3305a523216664166e07b806831e05d64,,0.00
+138094,ahmadmaha02,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:54Z,Open,FALSE,kubernetes/Kubernetes,997caf3297b97c321adfc7a8b68309eee9610db7,,0.00
+137756,zak905,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:54Z,Open,FALSE,kubernetes/Kubernetes,1885b45ccb5bd1aa2b1b7927d4ad6c79f2b292ed,,0.00
+137417,Harshal Patil,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:54Z,Open,FALSE,kubernetes/Kubernetes,5746e047bd1fb1057059fa6a0b8e1efe1c230df6,,0.00
+138093,ChengHao Yang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:54Z,Open,FALSE,kubernetes/Kubernetes,5ef77cb514dee40ed1d72445076578435090ad51,,0.00
+137110,Shaanveer Singh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:54Z,Open,FALSE,kubernetes/Kubernetes,5dd28f760caf6e6178a742dbeae7a06b5f5c72bb,,0.00
+137755,HirazawaUi,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:54Z,Open,FALSE,kubernetes/Kubernetes,964d79dd6e028be723d28d784ccc1ec7dd9c833e,,0.00
+137416,zylxjtu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:55Z,Open,FALSE,kubernetes/Kubernetes,865ac5be2ad62ef2baa640b28ce0693b632a93de,,0.00
+137108,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:55Z,Open,FALSE,kubernetes/Kubernetes,b895ce734fb9569b5696863c9b24ff6b7b11ed88,,0.00
+138092,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:55Z,Open,FALSE,kubernetes/Kubernetes,15bfd44fdffb0e2ed74e5424759654d7d358fe73,,0.00
+138091,Ijas Ahammed,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:25:55Z,Open,FALSE,kubernetes/Kubernetes,132430591088c7349dc11b838e3f145d2cd068ab,,0.00
+137414,Harshal Patil,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:55Z,Open,FALSE,kubernetes/Kubernetes,3012f58bba358bcedd8b1a9fde33caf535274199,,0.00
+137754,Scott Meyer,30,StructuralSlop,FALSE,6,,,0.0000,20,2026-03-31T09:25:55Z,Open,FALSE,kubernetes/Kubernetes,27dccc64bcdd8279d93042568e803d63afb5a1bc,,0.00
+137107,joshjms,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:55Z,Open,FALSE,kubernetes/Kubernetes,7c54689847eae27572847149c7b5f990ecb70a3a,,0.00
+138090,SataQiu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:55Z,Open,FALSE,kubernetes/Kubernetes,4df6d0904c94db97afd8832907d6abcce0aeb6fe,,0.00
+137753,Adam Kasztenny,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:56Z,Open,FALSE,kubernetes/Kubernetes,04977a0ea4592bfaa70d5095a4cfe99dd4b847e1,,0.00
+138089,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:56Z,Open,FALSE,kubernetes/Kubernetes,0ff9d45702050805231148314cc81f7c401b7df0,,0.00
+138088,Amritansh Amritansh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:56Z,Open,FALSE,kubernetes/Kubernetes,af0fcbba1145773a5db9d9962d3eb8beb2666342,,0.00
+138087,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:56Z,Open,FALSE,kubernetes/Kubernetes,10efa46fbb79864d72a0f6defa983c21b5064f80,,0.00
+137106,Adarsh Kumar Yadav,30,StructuralSlop,FALSE,0,antipattern:ncd_anomaly (x3),,0.0000,20,2026-03-31T09:25:56Z,Open,FALSE,kubernetes/Kubernetes,d543ce5faa42df1e34db46caad100d724d00541a,,0.00
+137412,Harshal Patil,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:56Z,Open,FALSE,kubernetes/Kubernetes,66d3bfbcc76c5e8146363839fe87bb246bba9282,,0.00
+138086,Nick Nikolakakis,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:25:56Z,Open,FALSE,kubernetes/Kubernetes,13938211025d96d9a8f2a5a3f97e9de8af27e59d,,0.00
+138083,AdeshDeshmukh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:57Z,Open,FALSE,kubernetes/Kubernetes,2db4d481c22970888074b81a9a4187ed9718ebcb,,0.00
+137105,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:57Z,Open,FALSE,kubernetes/Kubernetes,892c0738c3770812af04f9077bbe8ba480877557,,0.00
+137411,Joe Betz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:57Z,Open,FALSE,kubernetes/Kubernetes,a48ca688da3cf12eb10f101daa590051d0f0dbe8,,0.00
+137410,Chris Norman,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:57Z,Open,FALSE,kubernetes/Kubernetes,ae5be6986cf8355cfa192e9546e4d4d2bc236c23,,0.00
+138082,Lidang-Jiang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:57Z,Open,FALSE,kubernetes/Kubernetes,60d480f47617921b778f742925cc5af89d92cd24,,0.00
+137103,arcceus,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:57Z,Open,FALSE,kubernetes/Kubernetes,c57045b43cefbe9d0ca7984cbd03b1057f0207e6,,0.00
+137408,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:58Z,Open,FALSE,kubernetes/Kubernetes,4513498be155675fe4ac944b0f7ebdda3cb95d9d,,0.00
+137102,sivchari,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:58Z,Open,FALSE,kubernetes/Kubernetes,7246d1d40641c72ac7ab9272bea62b356f7d1738,,0.00
+137404,Nikateen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:58Z,Open,FALSE,kubernetes/Kubernetes,de2a2f2a614329b4020678e7df732ac0e0f93fbf,,0.00
+137752,Nitesh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:58Z,Open,FALSE,kubernetes/Kubernetes,70b66b3bad575100d0166223894a3baaa563045e,,0.00
+138081,Lidang-Jiang,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:25:58Z,Open,FALSE,kubernetes/Kubernetes,11fae6e93bf4b707b9da627371ea65b425c7822a,,0.00
+137403,Maciej Szulik,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:58Z,Open,FALSE,kubernetes/Kubernetes,0dec4fa548511eb79f64d5bb10cae2e3b9e5c5c4,,0.00
+137101,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:58Z,Open,FALSE,kubernetes/Kubernetes,d049bd123391f4c1a86e493888560d8549a52dc2,,0.00
+137751,Kevin Torres,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:59Z,Open,FALSE,kubernetes/Kubernetes,b969bbda8329f73326ef018ef62ae669f45e2210,,0.00
+137402,Tero Kauppinen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:59Z,Open,FALSE,kubernetes/Kubernetes,8cdc61b92403e2150bd40c0dab2125a375e915d9,,0.00
+137749,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:25:59Z,Open,FALSE,kubernetes/Kubernetes,d4181e8c20723a9d6a07ba5a6c40686745d6d432,,0.00
+138080,Lidang-Jiang,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:25:59Z,Open,FALSE,kubernetes/Kubernetes,c7a299b25056c17e1ee796837b88ba712ca088a7,,0.00
+137100,Ignoramuss,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:00Z,Open,FALSE,kubernetes/Kubernetes,7959f0d1e0448baf8342e6e3cd1dfe7e332f0947,,0.00
+138079,Lidang-Jiang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:00Z,Open,FALSE,kubernetes/Kubernetes,6d8854b90e22cfacc62d5a0fa8336e34c1f8b711,,0.00
+137747,Ijas Ahammed,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:00Z,Open,FALSE,kubernetes/Kubernetes,a57e36ba5f160d54c2120262f5f23ed36b41a6d1,,0.00
+137746,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:00Z,Open,FALSE,kubernetes/Kubernetes,5d3e8d9db654eadafbfaf6e7469bb008352a5742,,0.00
+137098,Yuan Wang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:00Z,Open,FALSE,kubernetes/Kubernetes,dfcf94431c5cba502621a2310552553bca7e9da4,,0.00
+137745,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:00Z,Open,FALSE,kubernetes/Kubernetes,6d0c877c002779150f32379b2dbf077ad64117f2,,0.00
+137744,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:01Z,Open,FALSE,kubernetes/Kubernetes,72b6f1b5907bdf7fcefcb65e2ec3c14827219400,,0.00
+138078,Lidang-Jiang,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:26:01Z,Open,FALSE,kubernetes/Kubernetes,370ad8178ed7aec7feb1845f182d45dc71d56168,,0.00
+137743,Davanum Srinivas,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:01Z,Open,FALSE,kubernetes/Kubernetes,d6f0df693e8e94e14cbfe974fcb8075d380588d1,,0.00
+137400,Chandan Maurya,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:01Z,Open,FALSE,kubernetes/Kubernetes,af6488c9d55ce282c19e21efa5917617c892d402,,0.00
+137742,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:01Z,Open,FALSE,kubernetes/Kubernetes,77f8d7c2a9571dd9a76ee1be8b234a4dddd2ad35,,0.00
+137095,Apoorv Darshan,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:26:01Z,Open,FALSE,kubernetes/Kubernetes,e7e901f8e6c582438fb8261a3afc33042810be0a,,0.00
+137399,Maciej Szulik,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:01Z,Open,FALSE,kubernetes/Kubernetes,bb744ec97bd03a2115d45578468e796a557536b9,,0.00
+138077,Lidang-Jiang,20,StructuralSlop,FALSE,2,antipattern:ncd_anomaly,,0.0000,20,2026-03-31T09:26:02Z,Open,FALSE,kubernetes/Kubernetes,6d5864e866e156ac6cc2ccf040dcaa5d65799611,,0.00
+137398,Rajneesh180,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:02Z,Open,FALSE,kubernetes/Kubernetes,95c15b54069922b0a66c198a064577ea0a160694,,0.00
+137738,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:02Z,Open,FALSE,kubernetes/Kubernetes,44665e5b6263593343696e9759ab5ece346f661f,,0.00
+138076,manidharanupoju24,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:02Z,Open,FALSE,kubernetes/Kubernetes,574fc07c37600ef29d1040a86f066c45e25a7e4d,,0.00
+137736,Akhil Mohan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:02Z,Open,FALSE,kubernetes/Kubernetes,e0ec980b4dee6739110eb81bce5f0f86981ac91c,,0.00
+137094,Apoorv Darshan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:02Z,Open,FALSE,kubernetes/Kubernetes,4d2cd62a0320c69ea0bf31fd9b9d765c1f555bde,,0.00
+137735,Antoni Zawodny,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:03Z,Open,FALSE,kubernetes/Kubernetes,d879ee47610ad0f53e9b2661cacea26b7ae68da8,,0.00
+138075,xigang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:03Z,Open,FALSE,kubernetes/Kubernetes,98a0f494504b5f55dbaf56e48652a2291af6a41e,,0.00
+138074,Ryan Brewster,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:03Z,Open,FALSE,kubernetes/Kubernetes,ec5c4163b1749dfbc785af675f865944fd6b5c4e,,0.00
+137734,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:03Z,Open,FALSE,kubernetes/Kubernetes,25c4f0123c5e83a00fbbedefa7bb06495f0eb27b,,0.00
+138072,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:03Z,Open,FALSE,kubernetes/Kubernetes,07c9f3ed4820670d7a64711eda754fd98af42526,,0.00
+138071,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:03Z,Open,FALSE,kubernetes/Kubernetes,ff11be9d4701684d2718dfb0807169d0b1f08ff9,,0.00
+137092,Jordan Liggitt,0,Necrotic,FALSE,0,architecture:zombie_dependency,,0.2000,20,2026-03-31T09:26:04Z,Open,FALSE,kubernetes/Kubernetes,7f4f6fff3ef33c8d3dfcfb2b03739e5228eb4f09,,0.00
+138070,Jefftree,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:04Z,Open,FALSE,kubernetes/Kubernetes,875a572f25bb7da59ccaf487d889658a10448a63,,0.00
+138069,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:04Z,Open,FALSE,kubernetes/Kubernetes,89ca7e8cea081eefadb82ab42b466aa9a5223a49,,0.00
+137733,Bharat Puri,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:04Z,Open,FALSE,kubernetes/Kubernetes,1571c2b0471aee408ae26668a24f7d8ab9317874,,0.00
+137090,Adrian Moisey,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:04Z,Open,FALSE,kubernetes/Kubernetes,3014499d20e465bfe1ca6b4435d09510caa25d7f,,0.00
+138068,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:04Z,Open,FALSE,kubernetes/Kubernetes,f4799930159ec752472a6e8580d39f9dbc075675,,0.00
+138067,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:05Z,Open,FALSE,kubernetes/Kubernetes,e9031664d3243a9ebbce2eb0f88eafc63a0e8a42,,0.00
+137088,Maciej Szulik,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:05Z,Open,FALSE,kubernetes/Kubernetes,76ba5f101cb2ae65e56b74852fada9039d291820,,0.00
+138066,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:05Z,Open,FALSE,kubernetes/Kubernetes,efd587e9685ae57e081c9a0df1f09fc842668bd3,,0.00
+138064,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:05Z,Open,FALSE,kubernetes/Kubernetes,efdcb44ee8ee02e9aaf6fe67ffad3ce7f572cbc2,,0.00
+137087,vinayakray19,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:05Z,Open,FALSE,kubernetes/Kubernetes,9f0252b1208c5fda3e712657dde01197cadd327c,,0.00
+137086,Alay Patel,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:06Z,Open,FALSE,kubernetes/Kubernetes,1ca0aae21a2f1df7dbe91bd532d277221db026d0,,0.00
+138063,Tushar Sariya,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:06Z,Open,FALSE,kubernetes/Kubernetes,175fe4cf630a9bfb126a5b1562e9b956b3baf6b7,,0.00
+138062,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:06Z,Open,FALSE,kubernetes/Kubernetes,b8b4d966a206dd5d350270225437a03911c7c38d,,0.00
+137731,Tim Allclair,100,StructuralSlop,FALSE,20,,,0.0000,20,2026-03-31T09:26:06Z,Open,FALSE,kubernetes/Kubernetes,9a1749788832059e3adcb3e64b0d8163750bb899,,0.00
+137084,Jordan Liggitt,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:06Z,Open,FALSE,kubernetes/Kubernetes,3a9e3b55fb55ae6e63212ec2f3bc4c545f734e38,,0.00
+138061,weak-fox,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:07Z,Open,FALSE,kubernetes/Kubernetes,acd6cce80d8d62f6d0bfd67a05827348dab58953,,0.00
+137730,张可10140699,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:07Z,Open,FALSE,kubernetes/Kubernetes,3b6461e4fb2b21474b8236e8372a11c103eaf3a0,,0.00
+137083,Bartosz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:07Z,Open,FALSE,kubernetes/Kubernetes,43c5d2a4195e91ee94aec01aa34ed03267a79052,,0.00
+138060,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:07Z,Open,FALSE,kubernetes/Kubernetes,2f5ed675cd3dcba7b2eed10712e010c807ce4da9,,0.00
+137727,Sergey Kanzhelev,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:07Z,Open,FALSE,kubernetes/Kubernetes,9aee7c917a89c9348a4ab841aef17b4c2ed526e6,,0.00
+137726,Srikanth Vejendla,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:07Z,Open,FALSE,kubernetes/Kubernetes,e75995fb780501d0db625f1c37932718cf3d3cdb,,0.00
+137081,Thomas Güttler,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:07Z,Open,FALSE,kubernetes/Kubernetes,8e7eb560230d989e17b257e208608896aed43abf,,0.00
+138059,Omer Aplatony,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:07Z,Open,FALSE,kubernetes/Kubernetes,e34c056adf0e795a180ac78f28e3e167bdfa9f35,,0.00
+137725,Kubernetes Prow Robot,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:08Z,Open,FALSE,kubernetes/Kubernetes,dea9cfa9fe67e588efded0cbf539ddee9a03d461,,0.00
+137080,Carlos Panato,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:08Z,Open,FALSE,kubernetes/Kubernetes,d9956b7fdeaea7166a5a6a0289d45063c0e6323d,,0.00
+138056,vshkrabkov,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:08Z,Open,FALSE,kubernetes/Kubernetes,1d743c1047ff3ed4cfbb103e5ff8860ec6ea672b,,0.00
+137721,Nitesh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:08Z,Open,FALSE,kubernetes/Kubernetes,6dd54d1e56c2147414469da2cc167ff1f2841ce7,,0.00
+137079,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:08Z,Open,FALSE,kubernetes/Kubernetes,e53d93a6bcab68aa02cac2b18fcc0f7f2d51b459,,0.00
+138053,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:08Z,Open,FALSE,kubernetes/Kubernetes,4ea33a55c3c79a7af2d1f64c7809e66f1a908bab,,0.00
+137720,Nitesh,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:26:09Z,Open,FALSE,kubernetes/Kubernetes,dc748a021558fd750d08a440ee3644deecb99f75,,0.00
+137078,Sascha Grunert,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:09Z,Open,FALSE,kubernetes/Kubernetes,d3919c7cef49691058fa9415a67c905a58f28204,,0.00
+137719,Sohan Kunkerkar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:09Z,Open,FALSE,kubernetes/Kubernetes,d2b77a8133d89fe694a8604c8db891f2d2bc1a7c,,0.00
+138052,Maciej Borsz,25,StructuralSlop,FALSE,5,,,0.0000,20,2026-03-31T09:26:09Z,Open,FALSE,kubernetes/Kubernetes,b03ff7417b4e87f841dc1683385758cae72ab692,,0.00
+138050,FANHIDE,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:09Z,Open,FALSE,kubernetes/Kubernetes,dc99c66f203b6cbc2beb96b515dc9ede87ccb9c1,,0.00
+137718,tiwari91,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:09Z,Open,FALSE,kubernetes/Kubernetes,a86508b6a9276da4e92c9cda8626bd3bf72ac9c7,,0.00
+138049,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:09Z,Open,FALSE,kubernetes/Kubernetes,3e7c6e3c83165a9732f320037cc6a0378a1cb8ac,,0.00
+138048,Pierluigi Lenoci,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:10Z,Open,FALSE,kubernetes/Kubernetes,233c72f750037438a20673989cf80081dc8cec78,,0.00
+138047,Akshat Sinha,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:26:10Z,Open,FALSE,kubernetes/Kubernetes,89eae8ba25bafa4802ee3e9bca7a0979217e2431,,0.00
+137717,tiwari91,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:10Z,Open,FALSE,kubernetes/Kubernetes,2c11016ff35035b3d918eb5997fdf7ca6c6ae4de,,0.00
+138046,Akshat Sinha,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:11Z,Open,FALSE,kubernetes/Kubernetes,03ce68529847855dde9c3e266e8af01b4d872ccf,,0.00
+137716,dap0am,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:11Z,Open,FALSE,kubernetes/Kubernetes,e09f9a367a57db040dfe25933d2e95a986a76182,,0.00
+138045,Natasha Sarkar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:11Z,Open,FALSE,kubernetes/Kubernetes,ba1ac16d2bcd6933f887d3a94b33004f505557c3,,0.00
+137715,Joe Betz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:11Z,Open,FALSE,kubernetes/Kubernetes,15ad8cbb6995e1c61c5f4fae4f50a8347452f20a,,0.00
+138043,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:12Z,Open,FALSE,kubernetes/Kubernetes,0eab463048fd9a0ccca7c1cf329e3eaf3b993738,,0.00
+137714,Natasha Sarkar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:12Z,Open,FALSE,kubernetes/Kubernetes,ed055fcad7f373881a989d4168ce154b50969d31,,0.00
+137713,Patrick Ohly,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:12Z,Open,FALSE,kubernetes/Kubernetes,5b437d00c735bfbb19ee7a21deaefe046b5071fd,,0.00
+138042,Francesco Romani,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:15Z,Open,FALSE,kubernetes/Kubernetes,1d5e94efa21cde88b543125455148483355672ff,,0.00
+137077,Kensei Nakada,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:26:15Z,Open,FALSE,kubernetes/Kubernetes,9dfc82f48a258c25cf7b8fdae3d405dc7c1e21a1,,0.00
+137396,Filip Křepinský,270,StructuralSlop,FALSE,50,antipattern:ncd_anomaly (x2),,0.0000,20,2026-03-31T09:26:16Z,Open,FALSE,kubernetes/Kubernetes,0dd860fa67c59640c64d75a5799c88d85a7c26dc,,0.00
+138041,Sean Sullivan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:16Z,Open,FALSE,kubernetes/Kubernetes,0b7a0ff0cf4c63aa95e6ba2694aa4245cd76547a,,0.00
+138037,Tushar Sariya,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:16Z,Open,FALSE,kubernetes/Kubernetes,5dfd9f91d25e13907fe040c2af96ca10755b8bfb,,0.00
+137076,atilsensalduz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:16Z,Open,FALSE,kubernetes/Kubernetes,7e3bd4cfa511f34bf8b77ef7b5dbb6d2cec0574b,,0.00
+138036,Tushar Sariya,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:16Z,Open,FALSE,kubernetes/Kubernetes,e8a1f78702b5c068f37940271f075b9f720ff3e5,,0.00
+138035,Alay Patel,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:16Z,Open,FALSE,kubernetes/Kubernetes,13b1e52ec8dd2372fc62c8309a40ea893aeea231,,0.00
+137394,Nikateen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:16Z,Open,FALSE,kubernetes/Kubernetes,0d267529e3c4237cda14f0d9a691ef01dbac24bd,,0.00
+137075,vinayakray19,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:17Z,Open,FALSE,kubernetes/Kubernetes,90194ea3b716b7a00ceca93b7467c5af70c24787,,0.00
+137711,duanwei33,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:17Z,Open,FALSE,kubernetes/Kubernetes,faf5af8e37138c8c9947a8572c8de7825c98ca7b,,0.00
+137073,Omar Sayed,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:17Z,Open,FALSE,kubernetes/Kubernetes,e1b18e34ffa8cecbe8d88a26151ee821128f7a61,,0.00
+137390,dalefrieswthat,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:17Z,Open,FALSE,kubernetes/Kubernetes,1fa5f83f66dea01b6a4f67296d41a90eb3ddbc1e,,0.00
+137072,ChengHao Yang,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:17Z,Open,FALSE,kubernetes/Kubernetes,2c35b799bf6aacf0ee79621d04f2291175806651,,0.00
+137709,Antoni Zawodny,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:17Z,Open,FALSE,kubernetes/Kubernetes,6511deadd86a91684b1ba386bb68add38224884e,,0.00
+137389,Kevin Hannon,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:17Z,Open,FALSE,kubernetes/Kubernetes,c93b5d14dc4f5f39cd0f8b488ba095bc3fc5e324,,0.00
+137708,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:17Z,Open,FALSE,kubernetes/Kubernetes,db60e61acbcf173643e4d37d14baa2e932a5d794,,0.00
+137070,Christian Nuss,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:18Z,Open,FALSE,kubernetes/Kubernetes,6c4c57f826e948293b096924a90f46c112000f25,,0.00
+137706,Konrad Kaim,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:18Z,Open,FALSE,kubernetes/Kubernetes,93755d411b324db8f1f2b35e8132dc7f6330d35a,,0.00
+137388,hoteye,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:18Z,Open,FALSE,kubernetes/Kubernetes,7d6ce9a5e44997371f525f6020eaaf012c0925bb,,0.00
+137704,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:18Z,Open,FALSE,kubernetes/Kubernetes,85bca3b6845fcf311a032943fabe5e368d9ad8f2,,0.00
+137386,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:18Z,Open,FALSE,kubernetes/Kubernetes,a902b8ffdc8fb1fe3dd5f60414d943ff6439439b,,0.00
+137703,Kenta Matsuo,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:19Z,Open,FALSE,kubernetes/Kubernetes,727f9afd27794e8a599f354f9bd0e1088fb1b618,,0.00
+137385,HVbajoria,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:19Z,Open,FALSE,kubernetes/Kubernetes,7acd0415aa5406345779a2d5df21e14e232cb5ea,,0.00
+137702,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:19Z,Open,FALSE,kubernetes/Kubernetes,59eed3d40ab92226c3e3e86b023a7a045b746293,,0.00
+137069,Matteo Fari,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:19Z,Open,FALSE,kubernetes/Kubernetes,a0cb0a155fea4c6aceee85a00c24dd812e93615f,,0.00
+137384,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:19Z,Open,FALSE,kubernetes/Kubernetes,682570580df37ce1781983eb01c25ee2781b9a4d,,0.00
+137066,Copilot,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:20Z,Open,FALSE,kubernetes/Kubernetes,cc483208aa306b8c4078d4118cf78a10e58481ec,,0.00
+137383,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:20Z,Open,FALSE,kubernetes/Kubernetes,68f9dbbf56d91ffada46f6f3cf3b5607fe8f972b,,0.00
+137701,philhuan,50,StructuralSlop,FALSE,10,,,0.0000,20,2026-03-31T09:26:20Z,Open,FALSE,kubernetes/Kubernetes,61fded4a0d17f3a791ee3e9ccacbf9e922e25737,,0.00
+137698,yashsingh74,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:20Z,Open,FALSE,kubernetes/Kubernetes,21211760683ad67f698f3ffe4b12ff287f3b2f7d,,0.00
+137065,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:20Z,Open,FALSE,kubernetes/Kubernetes,099b2aed5825cf2b7ae1d8cb587a737dfb1489bb,,0.00
+137064,olalekan odukoya,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:21Z,Open,FALSE,kubernetes/Kubernetes,fbe6f7f9f25a8198199af9bd75aba9d45e994b36,,0.00
+138033,kate-mwaura,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:21Z,Open,FALSE,kubernetes/Kubernetes,81814285472933165701d8aae7858dd03181f469,,0.00
+137696,woshizhicainiaoluguo,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:21Z,Open,FALSE,kubernetes/Kubernetes,13739120262bf8d8892905131baa4f58dc43f983,,0.00
+138032,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:21Z,Open,FALSE,kubernetes/Kubernetes,f7fd0a4f069dfa7aab2e17a91eef2a25804958fc,,0.00
+137063,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:21Z,Open,FALSE,kubernetes/Kubernetes,6cdd9e6bab92d198284e31a5a3d54b224028b289,,0.00
+138030,Antti Kervinen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:21Z,Open,FALSE,kubernetes/Kubernetes,9fd706ccd90dd4596ef5d92796b6e058dd4f51ad,,0.00
+137694,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:22Z,Open,FALSE,kubernetes/Kubernetes,2aca048cd75088e00eeabd7f085bd387799bc87c,,0.00
+138029,CHRSTAL SELVIN,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:22Z,Open,FALSE,kubernetes/Kubernetes,77312df3f8d6df3d8a3b6f1b0a94358134ed80dc,,0.00
+137382,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:22Z,Open,FALSE,kubernetes/Kubernetes,61003ad140ac573f097fc06ca0a66e18c4774ad8,,0.00
+137062,Sunyanan Choochotkaew,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:22Z,Open,FALSE,kubernetes/Kubernetes,bcc0778b9dabf8488a164e34e523427be945c0a2,,0.00
+137692,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:22Z,Open,FALSE,kubernetes/Kubernetes,629597225dafdf9e626c5dfaa937366fc9472e78,,0.00
+137691,杨军10092085,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:22Z,Open,FALSE,kubernetes/Kubernetes,cb68027affa8e3f4f986cf6d34d7bb571a2c7f1a,,0.00
+137380,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:23Z,Open,FALSE,kubernetes/Kubernetes,d05f4561f1141c42e820e7a40b5da52ad7b697cb,,0.00
+137060,LoginovIlia,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:23Z,Open,FALSE,kubernetes/Kubernetes,e8700651b48172280ef90d5f5f73f204cfbb7115,,0.00
+137689,Joe Betz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:23Z,Open,FALSE,kubernetes/Kubernetes,67a23785eef1011709bc415c3ef80c31760743be,,0.00
+137379,Anish Ramasekar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:23Z,Open,FALSE,kubernetes/Kubernetes,2727957fec9e44213fa1d9d5cf514d53c93fc39a,,0.00
+137684,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:23Z,Open,FALSE,kubernetes/Kubernetes,3b5b845d276257cf6f45f39bf249e01be84d513b,,0.00
+137059,mehrdadbn9,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:23Z,Open,FALSE,kubernetes/Kubernetes,d6c770468b6090838f02bd6373d84db658b76c06,,0.00
+137683,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:23Z,Open,FALSE,kubernetes/Kubernetes,97f00d18eebca2ee3f69531db3142177b981f240,,0.00
+137378,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:23Z,Open,FALSE,kubernetes/Kubernetes,5b4ae44f9287a6c17dcc39ec81a13c4e5b6520ca,,0.00
+137682,Aaron Prindle,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:24Z,Open,FALSE,kubernetes/Kubernetes,c0cf5d183819ebb9964ad437fdef4f9d5c275167,,0.00
+137377,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:24Z,Open,FALSE,kubernetes/Kubernetes,e9e2bc964a998be831fe3b5cb9e23984f7c5034b,,0.00
+137057,Praveen M,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:24Z,Open,FALSE,kubernetes/Kubernetes,0e6bf008b81297f5317af4b66335fd5538d9eb61,,0.00
+137679,Joe Betz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:24Z,Open,FALSE,kubernetes/Kubernetes,a5a0327d6dfb59de71ed15590d630f8d26e51915,,0.00
+137375,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:24Z,Open,FALSE,kubernetes/Kubernetes,09a7742ecd7292775d12fcd08cdebba7427592e6,,0.00
+137678,Aaron Prindle,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:24Z,Open,FALSE,kubernetes/Kubernetes,ccaab0cfd11e66cbcff9ff9e9a4658962c395f23,,0.00
+137374,Monis Khan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:24Z,Open,FALSE,kubernetes/Kubernetes,ba2a68e1dbfda3005a6474a404584fbf36498e5c,,0.00
+137056,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:26Z,Open,FALSE,kubernetes/Kubernetes,6121d5b1be4f7931d2daf4259146f429ac850ae2,,0.00
+137373,Rita Zhang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:26Z,Open,FALSE,kubernetes/Kubernetes,d28eb5524cd74648fc3afc89fc35fc9aecdb1b20,,0.00
+137371,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:26Z,Open,FALSE,kubernetes/Kubernetes,f33176fc009070ff7b6c57544fe085876c78800f,,0.00
+137055,Charles Wong,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:26Z,Open,FALSE,kubernetes/Kubernetes,ca13472a4bf2498d7fc28aa3fa36779c796da473,,0.00
+137370,Tero Kauppinen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:27Z,Open,FALSE,kubernetes/Kubernetes,0659a346eac54ef62029e439c5b01a971e868282,,0.00
+137053,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:27Z,Open,FALSE,kubernetes/Kubernetes,08ee348b477c2733bedae17e53ccebc84b48ab53,,0.00
+137369,kita456,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:27Z,Open,FALSE,kubernetes/Kubernetes,532cc47d710249928e9ae10fab6d4bd01eef6f4b,,0.00
+137052,Stephen Kitt,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:27Z,Open,FALSE,kubernetes/Kubernetes,3d1e90f95adc66679bcb675514ca188906b424f0,,0.00
+137051,vladikkuzn,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:28Z,Open,FALSE,kubernetes/Kubernetes,70165283df699cbc4193bfc86b3d584ffa65a7f3,,0.00
+138027,Francesco Romani,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:26:28Z,Open,FALSE,kubernetes/Kubernetes,9c0f626e6dc85baf9b6947024b21530b36a1a813,,0.00
+138026,Sean Sullivan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:29Z,Open,FALSE,kubernetes/Kubernetes,7a4d06ab1c7fc90f842656df478e562f9975e6ba,,0.00
+137366,S J Tharun,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:29Z,Open,FALSE,kubernetes/Kubernetes,b9be60a8c5325904a5efb05621ee471601e94b6a,,0.00
+137365,Yaroslav Borbat,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:29Z,Open,FALSE,kubernetes/Kubernetes,b9bf40645639615da939bd2048bad5fe28787a11,,0.00
+137364,Penghao,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:30Z,Open,FALSE,kubernetes/Kubernetes,1fbd77e3bc6924ca1f138d83a4475ba637938c48,,0.00
+137363,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:30Z,Open,FALSE,kubernetes/Kubernetes,268d9ecf0cf7842bea0d0bd39cfaef93a7de3de8,,0.00
+137362,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:30Z,Open,FALSE,kubernetes/Kubernetes,0b0b77ae20f8dc2cd4cd1be538773ae99a672a43,,0.00
+137361,Kishen Viswanathan,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:26:31Z,Open,FALSE,kubernetes/Kubernetes,18e32bc149b136da8727c4cc85e09bd4d3e4aa3b,,0.00
+137360,Chunxia202410,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:31Z,Open,FALSE,kubernetes/Kubernetes,9658c8b85e7a1635d6a5c3575098ee0be151499b,,0.00
+137677,haojiwu,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:26:32Z,Open,FALSE,kubernetes/Kubernetes,6046458062ac58656f0b350d8b094e3c6f35fe93,,0.00
+137359,Towaiji,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:32Z,Open,FALSE,kubernetes/Kubernetes,07a6d4b6b849912f79e534420c3ccd1f963b1619,,0.00
+137676,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:32Z,Open,FALSE,kubernetes/Kubernetes,27b99fe2ae38dce8a15fa429c43561157f5212e6,,0.00
+137358,xigang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:32Z,Open,FALSE,kubernetes/Kubernetes,ac1eb12281bdc7fb7e0269fb4bb914369b92bb64,,0.00
+137355,Lukasz Wojciechowski,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:33Z,Open,FALSE,kubernetes/Kubernetes,48eecb36703fca9de411f01f59f26798b4f2bf7d,,0.00
+137352,Natasha Sarkar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:33Z,Open,FALSE,kubernetes/Kubernetes,2d23d218022e8eca4d117b570b3d7a4e8c0d732f,,0.00
+137351,Krzysztof Ostrowski,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:33Z,Open,FALSE,kubernetes/Kubernetes,80cc27ae50f4eabb7728f731f738f1c2ca275167,,0.00
+137350,Morten Torkildsen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:33Z,Open,FALSE,kubernetes/Kubernetes,5c6122847f4ca14f7405c15f193760a7b2be3e27,,0.00
+137050,Filip Křepinský,270,StructuralSlop,FALSE,50,antipattern:ncd_anomaly (x2),,0.0000,20,2026-03-31T09:26:34Z,Open,FALSE,kubernetes/Kubernetes,ab7aa27241b89c8198d0d13c9bf2da318f37c2ef,,0.00
+137349,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:34Z,Open,FALSE,kubernetes/Kubernetes,3e041492d9d05226a04daa03f64a20df323c6ee1,,0.00
+137673,Aaron Prindle,75,StructuralSlop,FALSE,15,,,0.0000,20,2026-03-31T09:26:34Z,Open,FALSE,kubernetes/Kubernetes,a3510ae40c4e62f3de214c115ebd4b5ac7ba56a2,,0.00
+137049,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:34Z,Open,FALSE,kubernetes/Kubernetes,ca0433bdb28b46a97728f8ceb0c3177d836351e0,,0.00
+137348,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:34Z,Open,FALSE,kubernetes/Kubernetes,d6b91820b7bcd8ec6871ad74a668e3624e93a34e,,0.00
+137672,Tim Hockin,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:35Z,Open,FALSE,kubernetes/Kubernetes,b7c77385aae2d81d1ba495b68f4ec89e005726d7,,0.00
+137347,Morten Torkildsen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:35Z,Open,FALSE,kubernetes/Kubernetes,3caaccc0d991e2f0cd70e1e0f53a4f0f551819f9,,0.00
+137346,Anish Ramasekar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:35Z,Open,FALSE,kubernetes/Kubernetes,a509eee91faed0b2f186c8938cf52abbfaa6f732,,0.00
+137671,bishal7679,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:35Z,Open,FALSE,kubernetes/Kubernetes,53bd956a45726a37a2ed4fd45bc182870b239bd2,,0.00
+137669,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:36Z,Open,FALSE,kubernetes/Kubernetes,162be9e8eaa9b17bc6bea9b9dc97036c1dcbdef7,,0.00
+137345,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:36Z,Open,FALSE,kubernetes/Kubernetes,bc61d6192ae1e653637fd9cf9df9a0d1b6f4d582,,0.00
+138025,Sascha Grunert,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:26:36Z,Open,FALSE,kubernetes/Kubernetes,148932619658b49cda916796858842ae0c376745,,0.00
+138024,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:36Z,Open,FALSE,kubernetes/Kubernetes,65cc1c23a5647a568967b13c1724e5ca26b2969f,,0.00
+137344,ChengHao Yang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:36Z,Open,FALSE,kubernetes/Kubernetes,090ebf26550d4817a8925392930fd535b78f5eef,,0.00
+137668,Osmond James,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:36Z,Open,FALSE,kubernetes/Kubernetes,48b911432812edbd9324ef1297a319de7a08290b,,0.00
+138023,David Flanagan,15,StructuralSlop,FALSE,3,,,0.0000,20,2026-03-31T09:26:36Z,Open,FALSE,kubernetes/Kubernetes,fd9b1f63276937185c87bde569fded302bfb348b,,0.00
+137343,Hemant Kumar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:36Z,Open,FALSE,kubernetes/Kubernetes,7a2b077a71f703612f1d0fd3193fab15979880d3,,0.00
+138022,Michael Aspinwall,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:37Z,Open,FALSE,kubernetes/Kubernetes,fe88a9c6ffddb63fbda17fa08b5c40a35b32fae3,,0.00
+138021,VarshaUN,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:37Z,Open,FALSE,kubernetes/Kubernetes,d4fc4aeca3b4e6cec98cf9311cd5e4d1ac7c5f62,,0.00
+137342,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:37Z,Open,FALSE,kubernetes/Kubernetes,cdac4a1e2dba3d330d754778d1e6483b697001d5,,0.00
+137339,Jian Qiu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:37Z,Open,FALSE,kubernetes/Kubernetes,bb664ec43cc69b496a852056becedf04be183146,,0.00
+137338,Guna K Kambalimath,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:38Z,Open,FALSE,kubernetes/Kubernetes,4bf7ff34bc04de8db917cfcba1d61fe5e5344f3b,,0.00
+137337,Praveen M,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:38Z,Open,FALSE,kubernetes/Kubernetes,9f1f7dea1c60c3828e8a96635654afc297b6eb5f,,0.00
+137336,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:38Z,Open,FALSE,kubernetes/Kubernetes,56febb31fac36835c8b1ccc9327b4a4b5013765a,,0.00
+137335,Nick Baker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:39Z,Open,FALSE,kubernetes/Kubernetes,304ef502848d71e73b9106ee825d6ed6a8c51edd,,0.00
+137667,Maciej Szulik,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:39Z,Open,FALSE,kubernetes/Kubernetes,f104d7b45120b137485bfba4e7a2504d541e536b,,0.00
+137334,Gavin Lam,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:26:39Z,Open,FALSE,kubernetes/Kubernetes,b2178efa6464ca1531a6a74381d5e9a14776d4be,,0.00
+137666,Maciej Szulik,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:40Z,Open,FALSE,kubernetes/Kubernetes,8bd7b3f6ec77ee8cd107e3c8eb62ce89f051dfeb,,0.00
+137665,Samarth Verma,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:40Z,Open,FALSE,kubernetes/Kubernetes,77de7455d372b50e5647522c1298a45f9eb78f51,,0.00
+137333,Jon Huhn,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:40Z,Open,FALSE,kubernetes/Kubernetes,db8e2f48423237161a27c646b568630458c80b41,,0.00
+138018,Antoni Zawodny,280,StructuralSlop,FALSE,50,antipattern:ncd_anomaly (x3),,0.0000,20,2026-03-31T09:26:40Z,Open,FALSE,kubernetes/Kubernetes,cc0a3ab1471cb877c246e9122133b60575003f79,,0.00
+137664,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:40Z,Open,FALSE,kubernetes/Kubernetes,db91a0ffaa6add0309f7a96fcad26ed2a1cd6f73,,0.00
+137663,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:40Z,Open,FALSE,kubernetes/Kubernetes,4e33d5257b1012dc90c99cbf4c795e4793c99ebc,,0.00
+137332,Gavin Lam,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:40Z,Open,FALSE,kubernetes/Kubernetes,e5920df4dae91e6548108a572d6efe9c1e7a0bf4,,0.00
+138017,Abhishek Kr Srivastav,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:40Z,Open,FALSE,kubernetes/Kubernetes,43c5fa9b4efc468f41aa02c79ae332d632e7ca19,,0.00
+137662,Antoni Zawodny,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:41Z,Open,FALSE,kubernetes/Kubernetes,fa29c9db6aee656a42323a587a852b2d3fdc9c0d,,0.00
+137330,ChengHao Yang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:41Z,Open,FALSE,kubernetes/Kubernetes,195b9f598db5d366f34eb2931aa0bf0a66f25c6d,,0.00
+138016,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:41Z,Open,FALSE,kubernetes/Kubernetes,c8825c6539599ea05b4e4c013b996c863a174db4,,0.00
+138014,Aditi Gupta,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:41Z,Open,FALSE,kubernetes/Kubernetes,fc1da8940cb1a4db78426ceb9ce8e5eb36781d23,,0.00
+137661,Francesco Romani,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:41Z,Open,FALSE,kubernetes/Kubernetes,65f77873c28315f8545c3d49e15f56f989de9d02,,0.00
+137329,Natasha Sarkar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:41Z,Open,FALSE,kubernetes/Kubernetes,8504c0d4e3b0b5d2e623ac9d218be66cc1f57ee2,,0.00
+138013,Aditi Gupta,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:41Z,Open,FALSE,kubernetes/Kubernetes,7da800ecddf0c0ef8403948a0f1a080b62167c48,,0.00
+137660,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:42Z,Open,FALSE,kubernetes/Kubernetes,cc3637a8f96f6d27877066058d665205554cf575,,0.00
+138010,Anish Ramasekar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:42Z,Open,FALSE,kubernetes/Kubernetes,9c3d2cc7eea79807f74024715e158a08cfa998e5,,0.00
+137659,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:42Z,Open,FALSE,kubernetes/Kubernetes,8c5548edd6a62e073a8c67c426b8c9c6a911f8a1,,0.00
+138007,ozalakshay,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:26:42Z,Open,FALSE,kubernetes/Kubernetes,3b71f3f5c67a972bb67f840a06bdaded49e7b95c,,0.00
+137327,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:42Z,Open,FALSE,kubernetes/Kubernetes,fe437396cdaaa1e997191a1e2e4f14418b30c6ca,,0.00
+138006,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:42Z,Open,FALSE,kubernetes/Kubernetes,72ed617db18d9c52e946cb5a4fe0524551fc49e4,,0.00
+138005,Arnaud Meukam,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:42Z,Open,FALSE,kubernetes/Kubernetes,baeef8f955463b8bb77f3c69b54d94cb4194e07a,,0.00
+137657,Aaron Prindle,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:43Z,Open,FALSE,kubernetes/Kubernetes,8e82aed8fa8f464628529a1a0fda3fa38ae3a510,,0.00
+137326,Amritansh Amritansh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:43Z,Open,FALSE,kubernetes/Kubernetes,fbb68965f2729d173e763330d6b3c8a3d5a92f5b,,0.00
+137656,Samarth Verma,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:43Z,Open,FALSE,kubernetes/Kubernetes,9d12d14956e3e44ad10a6d6278db776269979967,,0.00
+138004,Jordan Liggitt,20,StructuralSlop,FALSE,2,antipattern:ncd_anomaly,,0.0000,20,2026-03-31T09:26:43Z,Open,FALSE,kubernetes/Kubernetes,1cc50ce310930b6b1743b36441fcc59099d21f6f,,0.00
+137652,Hamza,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:43Z,Open,FALSE,kubernetes/Kubernetes,82f1143ee526195933da1a497de82ef354fe861d,,0.00
+137324,Priya M P,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:43Z,Open,FALSE,kubernetes/Kubernetes,6c883cd00d9fb2a744525e243483f1165fa74bf0,,0.00
+138003,Chadi Taqi,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:43Z,Open,FALSE,kubernetes/Kubernetes,a2258d1cf6a8d118a677e00eb4bd8c92a5ac1f4d,,0.00
+137321,Jon Huhn,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:43Z,Open,FALSE,kubernetes/Kubernetes,b0ec5682490215a2cfae84cf4517da9549d13e7e,,0.00
+138002,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:44Z,Open,FALSE,kubernetes/Kubernetes,ed9bc4d2a7ad5256a4433413df11afdf5bcc221d,,0.00
+137319,qiuxue,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:44Z,Open,FALSE,kubernetes/Kubernetes,e71e73bc3d7b2e638b9527d9854b845bb58e524b,,0.00
+138001,Piotr Rogowski,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:44Z,Open,FALSE,kubernetes/Kubernetes,acfc2ea508ddd6688bcc3fd51a24ba020aebcf03,,0.00
+137318,ashwanth,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:44Z,Open,FALSE,kubernetes/Kubernetes,f96372d66ad900bcce09918edc90d7c1af256d81,,0.00
+138000,Prince Pereira,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:26:45Z,Open,FALSE,kubernetes/Kubernetes,1129f92e208ebe1074b73c6d63de43497e0e35ca,,0.00
+137316,kanywst,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:45Z,Open,FALSE,kubernetes/Kubernetes,2b2d27f7f85b224e0eddcfd754ea8ca3ff623f22,,0.00
+137048,Carlos Panato,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:45Z,Open,FALSE,kubernetes/Kubernetes,2f0b47d199ec296ca1322e435f33c9b2dda98595,,0.00
+137999,Rajneesh180,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:45Z,Open,FALSE,kubernetes/Kubernetes,bab9b034a3da634dfaa42db772a6a179d19b6009,,0.00
+137313,ChengHao Yang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:45Z,Open,FALSE,kubernetes/Kubernetes,fe5652f1c26b6857f48693fccbe23f5e6e1b269a,,0.00
+137312,Matteo Fari,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:46Z,Open,FALSE,kubernetes/Kubernetes,f3eade0da138a058b4f4fa063088b2c88170227b,,0.00
+137311,Mujib Ahasan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:46Z,Open,FALSE,kubernetes/Kubernetes,3d99d70424165eb678bb7082f3e22b2927f4384d,,0.00
+137047,Karthik Bhat,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:47Z,Open,FALSE,kubernetes/Kubernetes,d05c506539531c4d5ce5ef04541f65cd43276dc9,,0.00
+137046,Ed Bartosh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:48Z,Open,FALSE,kubernetes/Kubernetes,1b258b0de7501dca4b4427295a480efc7e9bb34f,,0.00
+137310,KunWuLuan,50,StructuralSlop,FALSE,8,antipattern:ncd_anomaly,,0.0000,20,2026-03-31T09:26:48Z,Open,FALSE,kubernetes/Kubernetes,7806a9a8d2cbd9721039428121cdaa801d274ce3,,0.00
+137307,葛平,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:48Z,Open,FALSE,kubernetes/Kubernetes,f50c585aa678dc2befb2ee555c04a2f285b009d3,,0.00
+137045,Kishen Viswanathan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:48Z,Open,FALSE,kubernetes/Kubernetes,0e1c1f2814636a3ac7f68237803cbadcf239083a,,0.00
+137043,ChengHao Yang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:49Z,Open,FALSE,kubernetes/Kubernetes,aceab47fef3d07f42581c714e408af136d42a00d,,0.00
+137305,donychen1134,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:26:49Z,Open,FALSE,kubernetes/Kubernetes,1a7bc93fcc11c242b47fefd334e6482dc0529a32,,0.00
+137304,Aaron Prindle,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:50Z,Open,FALSE,kubernetes/Kubernetes,e57b3a74f37754c9455a3debafd25c88d434e69d,,0.00
+137302,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:50Z,Open,FALSE,kubernetes/Kubernetes,950224c4609d4d321c156fab5133546e6ed29c8f,,0.00
+137301,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:50Z,Open,FALSE,kubernetes/Kubernetes,628754d2ca166e0ca937320e7ccc7ad9a3ee8606,,0.00
+137651,yongruilin,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:26:51Z,Open,FALSE,kubernetes/Kubernetes,274fcdb9302f7bfb7e97a215029b6a8504baf85a,,0.00
+137300,Peter Engelbert,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:51Z,Open,FALSE,kubernetes/Kubernetes,86d8adacd7a86606ab6e5ae77cd359c310b53a0e,,0.00
+137299,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:51Z,Open,FALSE,kubernetes/Kubernetes,292e4ca469abdba8c4fced92128bc1008338c383,,0.00
+137298,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:52Z,Open,FALSE,kubernetes/Kubernetes,b3c1418312d30cbcf09ff59da946886a57ec0608,,0.00
+137297,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:52Z,Open,FALSE,kubernetes/Kubernetes,f11bb487385c02e54b41c9c7c890e7ca770924f2,,0.00
+137296,Michael Aspinwall,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:52Z,Open,FALSE,kubernetes/Kubernetes,0ce498ff21296f44dfa980d8679c0b7697e2d6b8,,0.00
+137041,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:53Z,Open,FALSE,kubernetes/Kubernetes,25b7e19c7954ee07103d3729a9fd12166ae744f8,,0.00
+137295,Lukas Hoehl,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:53Z,Open,FALSE,kubernetes/Kubernetes,6fee34d9f32cb52eb75d7850af5202e6359f595f,,0.00
+137294,ChengHao Yang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:53Z,Open,FALSE,kubernetes/Kubernetes,9df11cea04f7ebb800dcab7cd8f80a37a91f83ea,,0.00
+137998,Marek Siarkowicz,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:26:53Z,Open,FALSE,kubernetes/Kubernetes,a4f94edc37eabb92d508589f4511e15f75f4eb86,,0.00
+137293,Adrian Moisey,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:53Z,Open,FALSE,kubernetes/Kubernetes,80c6507ccef2455346d73bb6f07dac405d9dc48a,,0.00
+137292,Ondra Kupka,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:54Z,Open,FALSE,kubernetes/Kubernetes,1fd08148a7f4db6b4ae6f93fc6469cf273262ffe,,0.00
+137038,ChengHao Yang,20,StructuralSlop,FALSE,0,antipattern:ncd_anomaly (x2),,0.0000,20,2026-03-31T09:26:54Z,Open,FALSE,kubernetes/Kubernetes,5c995d27cb1eb78c533d9c9aa0eda4be12f7a410,,0.00
+137291,Bryce Palmer,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:54Z,Open,FALSE,kubernetes/Kubernetes,82d8b65bf07ee16237f0af5704c5f89e6fec971a,,0.00
+137037,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:54Z,Open,FALSE,kubernetes/Kubernetes,bbbc09fb118e1fbbb34fc62f5aafb4e7852ab7ef,,0.00
+137290,bishal7679,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:55Z,Open,FALSE,kubernetes/Kubernetes,b51c9581ad831cf9f030a98e0ba32cc77668f3ab,,0.00
+137036,Stefan Bueringer,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:55Z,Open,FALSE,kubernetes/Kubernetes,0b7dd2490d8c1fdb4691e92ff465f3aa5b91cf69,,0.00
+137289,Francesco Romani,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:55Z,Open,FALSE,kubernetes/Kubernetes,f7bd739f225688833435fe295d17f2619f11bf55,,0.00
+137288,Francesco Romani,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:56Z,Open,FALSE,kubernetes/Kubernetes,404f0f9b6d7e392fb4b6ffa8461b52bb852a9fa2,,0.00
+137287,Mujib Ahasan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:56Z,Open,FALSE,kubernetes/Kubernetes,e70323ed25ba4e5a68fbdcbd6472270a1dbc6d0c,,0.00
+137035,machichima,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:56Z,Open,FALSE,kubernetes/Kubernetes,ef87e3f5b71aac0cc4bc78ab354ec6b54440a7e9,,0.00
+137286,Humble Devassy Chirammal,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:56Z,Open,FALSE,kubernetes/Kubernetes,600d188f2b02eea974509062c04186309065ff16,,0.00
+137285,Filip Křepinský,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:57Z,Open,FALSE,kubernetes/Kubernetes,1397b91c66c17f5df7eb2d5bff57ed10888479d4,,0.00
+137033,machichima,50,Critical,FALSE,0,"security:tls_verification_bypass — `InsecureSkipVerify: true` disables TLS certificate verification entirely, enabling MitM attacks; see CVE-2022-27664, CVE-2023-29409; remove this field or set it to `false` (line=41)",,0.0000,150,2026-03-31T09:26:57Z,Open,FALSE,kubernetes/Kubernetes,4479be776506eca5eefe9d5492d16d3c63e8bcfc,,0.00
+137284,Tsubasa Watanabe,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:57Z,Open,FALSE,kubernetes/Kubernetes,30b811a99bd9556cb789e01a69ba191d79f13cec,,0.00
+137032,helayoty,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:57Z,Open,FALSE,kubernetes/Kubernetes,83a30f8bac0d3d227a0d71962713d8994202b25c,,0.00
+137650,yongruilin,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:26:57Z,Open,FALSE,kubernetes/Kubernetes,9b963cf15ec7d98d067e9ad6b5d0bb942b5a6405,,0.00
+137283,LarytheLord,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:57Z,Open,FALSE,kubernetes/Kubernetes,e941f65be6fadeb69b63c2c3fa60aaed94186fae,,0.00
+137647,Jon Huhn,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:57Z,Open,FALSE,kubernetes/Kubernetes,71f02bb2f32b671b1f3df78650c8227e3066742e,,0.00
+137279,Humble Devassy Chirammal,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:58Z,Open,FALSE,kubernetes/Kubernetes,81633663a7ee9c7ad64b55bdb0dae341c078b58c,,0.00
+137030,Darshan Murthy,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:58Z,Open,FALSE,kubernetes/Kubernetes,99c6f2a19eba93e802a9e55a48accb4dd894e224,,0.00
+137278,Humble Devassy Chirammal,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:58Z,Open,FALSE,kubernetes/Kubernetes,6f022890dfc0abde7f8a04f2cb89d457d0fda6d5,,0.00
+137029,ermias19,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:58Z,Open,FALSE,kubernetes/Kubernetes,dfba43ef6f991ce2b4115cc81ef9558fa293c99a,,0.00
+137028,Nour,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:59Z,Open,FALSE,kubernetes/Kubernetes,71f6d73937f8f69ba9177abe276f2912028a69bd,,0.00
+137277,Karthik Bhat,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:59Z,Open,FALSE,kubernetes/Kubernetes,72609c329a37c7a06b846f942c4147a8e144d3ab,,0.00
+137275,yongruilin,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:59Z,Open,FALSE,kubernetes/Kubernetes,9454a3069b3774f066558cb0091afb83d12f802e,,0.00
+137026,4RH1T3CT0R7,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:59Z,Open,FALSE,kubernetes/Kubernetes,b5755e485bfcac5ed0e6a7bd52218c21b01d0945,,0.00
+137274,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:26:59Z,Open,FALSE,kubernetes/Kubernetes,7b5dfd5609fdb73a5005cf5f572dfa06caf560bd,,0.00
+137997,Marek Siarkowicz,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:27:00Z,Open,FALSE,kubernetes/Kubernetes,0b87e643e79c4481aabb8fcdbc7e4c5e2b38c464,,0.00
+137996,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:00Z,Open,FALSE,kubernetes/Kubernetes,7c6591928511ed4b0c91beac7d1c55ae2264cfd7,,0.00
+137272,Peter Engelbert,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:00Z,Open,FALSE,kubernetes/Kubernetes,71a7aeaff0f57dc53067c32f418f06c98cbbe7ee,,0.00
+137271,Bartosz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:00Z,Open,FALSE,kubernetes/Kubernetes,d9da8c7c4a25cee553720737fdec07006e063da1,,0.00
+137994,Andy Zhang,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:27:00Z,Open,FALSE,kubernetes/Kubernetes,ed1df1d6ae7c13d51c39e4e4eb8945051a7f23e7,,0.00
+137022,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:00Z,Open,FALSE,kubernetes/Kubernetes,5cfe79c4d3d3d9c28defef32e3d91e3dd5f22356,,0.00
+137021,yongruilin,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:01Z,Open,FALSE,kubernetes/Kubernetes,c246753025e54e3ea77f236d0f618310ce7116e1,,0.00
+137991,yashsingh74,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:01Z,Open,FALSE,kubernetes/Kubernetes,f659ef23d8862aaff7106a089a1cb25a16c32ed3,,0.00
+137990,hoteye,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:27:01Z,Open,FALSE,kubernetes/Kubernetes,4520b2c1b0c9cdd7043578f8668da09800f49925,,0.00
+137270,Antonio Ojea,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:01Z,Open,FALSE,kubernetes/Kubernetes,99259f73ba7defab54cca6af977fcbc42185738f,,0.00
+137020,Michael Zappa,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:01Z,Open,FALSE,kubernetes/Kubernetes,38973612b186b799f7c1b58bd2d9568da350b50b,,0.00
+137989,hoteye,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:02Z,Open,FALSE,kubernetes/Kubernetes,93f0ba1add2b93a8ad913828bdae3a53938b67a6,,0.00
+137268,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:02Z,Open,FALSE,kubernetes/Kubernetes,c4c9a9d4de4cca32126c269912d149ef0a6b53c6,,0.00
+137019,olalekan odukoya,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:02Z,Open,FALSE,kubernetes/Kubernetes,03060174b8e040b9cb086c7e4d613c082c34e1e8,,0.00
+137988,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:02Z,Open,FALSE,kubernetes/Kubernetes,2bde6b664a167dd7352476f69cb9da03c5461b40,,0.00
+137266,kita456,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:02Z,Open,FALSE,kubernetes/Kubernetes,330d2bdc1b7bbdf90b21078bb0988ce9a893043b,,0.00
+137987,Joe Betz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:03Z,Open,FALSE,kubernetes/Kubernetes,22a2ef4fdc5cb85ca3cb4dacd2dfde5691564c58,,0.00
+137018,ksauraj,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:03Z,Open,FALSE,kubernetes/Kubernetes,908b33939d72fc6b6f453cf55c4a3891fb464b9b,,0.00
+137264,Shaanveer Singh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:03Z,Open,FALSE,kubernetes/Kubernetes,5321fc8524072c82b98735223e39bdf5fb5848cd,,0.00
+137986,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:03Z,Open,FALSE,kubernetes/Kubernetes,84f520c9ff8fc8919f6ef59decc00b240a236c87,,0.00
+137017,Your Name,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:03Z,Open,FALSE,kubernetes/Kubernetes,4c9af15a65e1f0613908cdc9009f4ca48b66f6cb,,0.00
+137985,Nitesh,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:27:04Z,Open,FALSE,kubernetes/Kubernetes,cbb6f621d0ff69186c2c47e55d9ec7f45b3e31cd,,0.00
+137016,Guna K Kambalimath,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:04Z,Open,FALSE,kubernetes/Kubernetes,9a7d502df5d42ecf9becc58399d33f54630622d1,,0.00
+137646,Benjamin Elder,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:27:04Z,Open,FALSE,kubernetes/Kubernetes,dd3efcf7a971cf7a985070531e5bd20b52a6c68e,,0.00
+137015,Nour,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:04Z,Open,FALSE,kubernetes/Kubernetes,aa5e5ea9d6e825bd9e5c39aeb9553b2950bea96a,,0.00
+137983,gujiu.fsd,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:04Z,Open,FALSE,kubernetes/Kubernetes,2f9ae3c36c47696e634828d0c23ca79f230fc36e,,0.00
+137645,Osmond James,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:05Z,Open,FALSE,kubernetes/Kubernetes,7ce4c1c38a323b202218b3236beb84094e33fa3e,,0.00
+137644,Osmond James,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:05Z,Open,FALSE,kubernetes/Kubernetes,8c41cef0de9340899d5af7a5a951082442ed60de,,0.00
+137982,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:05Z,Open,FALSE,kubernetes/Kubernetes,395612d9e307b66dcbc753a2e3f3142f45efd667,,0.00
+137980,weak-fox,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:06Z,Open,FALSE,kubernetes/Kubernetes,46cda8eb8419bb92f53924957ab876b705d9daed,,0.00
+137013,Antonio Ojea,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:06Z,Open,FALSE,kubernetes/Kubernetes,9faf98b4f3ff06fd1c3dd1d2f0097abef9da9bb0,,0.00
+137978,Ania Borowiec,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:06Z,Open,FALSE,kubernetes/Kubernetes,e622b86069a925de2b650da6af4b254a958d057d,,0.00
+137008,Shaun Hopper,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:06Z,Open,FALSE,kubernetes/Kubernetes,1c57c204e0f06ae4493d1d462d61755b2c0f9c5d,,0.00
+137976,Basavaraj PB,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:07Z,Open,FALSE,kubernetes/Kubernetes,4f94521b837e9b4c345f6554826da1e576735999,,0.00
+137006,Ahmed-Jawad-Tahmid,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:27:07Z,Open,FALSE,kubernetes/Kubernetes,240af9bdaabf5233a5f2c92b6f59f60db40e18d9,,0.00
+137975,pt0233302,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:07Z,Open,FALSE,kubernetes/Kubernetes,05504ae2caba8e6c292ba915e122d39d4e2915a9,,0.00
+137003,hoteye,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:07Z,Open,FALSE,kubernetes/Kubernetes,beefa128aaf51dfc6885c00375347c9fdb0ef0d4,,0.00
+137974,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:07Z,Open,FALSE,kubernetes/Kubernetes,efe63a45e70e90678f9a8b9a737671cd5cae9555,,0.00
+137971,Sasmita Padhy,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:08Z,Open,FALSE,kubernetes/Kubernetes,9b3e234e34a56ccfae20a7ed1f868aece13a5d84,,0.00
+137002,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:08Z,Open,FALSE,kubernetes/Kubernetes,65564e20774875564fc7c1df626571782b4b8794,,0.00
+137970,danny.song,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:08Z,Open,FALSE,kubernetes/Kubernetes,2266830ab766ef13c518b93a2aab1bf6c126bcb4,,0.00
+137001,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:08Z,Open,FALSE,kubernetes/Kubernetes,d5e87fe5c7bba33d2129780481a92e98378713b9,,0.00
+137969,danny.song,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:09Z,Open,FALSE,kubernetes/Kubernetes,fd92938107f4ebf8f06a6e23279a6479de7d0af1,,0.00
+137964,Franciszek Hnatów,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:09Z,Open,FALSE,kubernetes/Kubernetes,b6ba7fe637b9d4a973598209b34ec0af1547c2c6,,0.00
+137000,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:09Z,Open,FALSE,kubernetes/Kubernetes,82c858d4ed825d9cef7192603b39341f622ef77d,,0.00
+137963,Weixie Cui,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:27:09Z,Open,FALSE,kubernetes/Kubernetes,000258133c3ab34dcc7c090c0d661300b1df2b2d,,0.00
+137262,carlory,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:27:09Z,Open,FALSE,kubernetes/Kubernetes,1976a805b0f7aa26a67dde40ac2b47d1eacf7a48,,0.00
+137261,Ondra Kupka,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:09Z,Open,FALSE,kubernetes/Kubernetes,aa494f8174d745c3d9842f3d48272a3c2d6dcbcc,,0.00
+136998,yongruilin,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:09Z,Open,FALSE,kubernetes/Kubernetes,8dd711ea808290692eb0442ffa045707cd967631,,0.00
+137962,omarbenabdejlil,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:10Z,Open,FALSE,kubernetes/Kubernetes,bf5c985282818c5d2ea241b2baadf44871af33b0,,0.00
+136996,Bryce Palmer,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:10Z,Open,FALSE,kubernetes/Kubernetes,439ee9f19f2e4455b4dc25aa14a957b6a6a0fa26,,0.00
+137960,Weixie Cui,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:10Z,Open,FALSE,kubernetes/Kubernetes,de652a3b002608558fc4344f6bd0e03b8204d87e,,0.00
+136995,Harshit Chaudhary,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:11Z,Open,FALSE,kubernetes/Kubernetes,a44c63ee06ceb74203715c6f70663dfa56f3b0c0,,0.00
+137643,Benjamin Elder,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:27:11Z,Open,FALSE,kubernetes/Kubernetes,87990decd246dc92050bff56aaf00be81c044576,,0.00
+137642,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:11Z,Open,FALSE,kubernetes/Kubernetes,5ef85a8d18b300a96acd53d887e08363e217954b,,0.00
+136993,Huy Pham,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:11Z,Open,FALSE,kubernetes/Kubernetes,dfda908ab2dfa48ebb7aa56941b3f1021882e9d4,,0.00
+137641,helayoty,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:11Z,Open,FALSE,kubernetes/Kubernetes,fc88e37288216b2e6a26e0cc232d885ba643bcb3,,0.00
+137640,Robert Wipfel,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:12Z,Open,FALSE,kubernetes/Kubernetes,4aef2f70afb83b40a369034284ac6cd3011e4fb3,,0.00
+136992,Rohit Chaudhari,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:12Z,Open,FALSE,kubernetes/Kubernetes,b4687fff889637684b150401b303547b105c52ee,,0.00
+137639,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:12Z,Open,FALSE,kubernetes/Kubernetes,1677969a8a86c398414b8ccf8d6e6a749f37026e,,0.00
+137638,Humble Devassy Chirammal,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:27:12Z,Open,FALSE,kubernetes/Kubernetes,8ed6db57446eee028443b0b3aaea06dad3d07cfa,,0.00
+136990,Carlos Panato,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:12Z,Open,FALSE,kubernetes/Kubernetes,a1736c15951adf14ff7c05845027947076c9a763,,0.00
+137637,Qi Wang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:12Z,Open,FALSE,kubernetes/Kubernetes,3af0ef22c954099e43d44c0d37cf9b5f6c4cfbac,,0.00
+136989,Jon Huhn,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:13Z,Open,FALSE,kubernetes/Kubernetes,d80f384b702e4c6630e6f46b2926ab5e45553c97,,0.00
+137636,Maciej Szulik,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:13Z,Open,FALSE,kubernetes/Kubernetes,d11acb0d8998cbe98ce665c264dc4530aa0d0e76,,0.00
+137634,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:13Z,Open,FALSE,kubernetes/Kubernetes,9fcdecad9feff782ca80f925974231ca81ef3935,,0.00
+136988,Predrag Knezevic,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:13Z,Open,FALSE,kubernetes/Kubernetes,7d855871267a3a9698af2862c79ebb7d4d2ec308,,0.00
+137959,wangchunfeng02,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:13Z,Open,FALSE,kubernetes/Kubernetes,f4cfd55e5483b991f8dd52b4fb49d9e8b43842a6,,0.00
+136987,Ayato Tokubi,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:13Z,Open,FALSE,kubernetes/Kubernetes,3256f5175f96d07d8a14941cb4a281ca48e8116f,,0.00
+137958,Ed Bartosh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:14Z,Open,FALSE,kubernetes/Kubernetes,e3aa2b9b2930403456d50d80421b6e241788e695,,0.00
+137957,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:14Z,Open,FALSE,kubernetes/Kubernetes,2e60e1407b79b3216b0e882f81957b226afda9b8,,0.00
+137956,Ivan Valdes,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:15Z,Open,FALSE,kubernetes/Kubernetes,1c83d899698430766a56b43470a5c0dc8dad4371,,0.00
+137955,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:15Z,Open,FALSE,kubernetes/Kubernetes,022a649b110c45f1685a841ed70335bee1b7c6da,,0.00
+137954,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:15Z,Open,FALSE,kubernetes/Kubernetes,be5285b46fbe26ad41988c3800e38353acad18ae,,0.00
+137953,Avinesh Singh,15,StructuralSlop,FALSE,3,,,0.0000,20,2026-03-31T09:27:16Z,Open,FALSE,kubernetes/Kubernetes,e2660960f2e0eca0fb49c57091d712d604e702f6,,0.00
+137952,Jon Huhn,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:16Z,Open,FALSE,kubernetes/Kubernetes,db2b8c6bee6f57fa19109450c6210cbd93b9fdb5,,0.00
+137949,Ayato Tokubi,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:16Z,Open,FALSE,kubernetes/Kubernetes,0acd0a446885ee30683eadbf9ea6efe7b04e482d,,0.00
+136985,Carlos Panato,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:16Z,Open,FALSE,kubernetes/Kubernetes,69d9b9ba0c4db16212fec5ee7a3a1a90d730f6ca,,0.00
+137946,Jordan Liggitt,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:16Z,Open,FALSE,kubernetes/Kubernetes,0519b8e7848b9b8f983ec2f823881e801d4902c8,,0.00
+137945,Retr0-XD,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:17Z,Open,FALSE,kubernetes/Kubernetes,946d424bc8aef1779733dd1698364f115f256be5,,0.00
+137944,Jon Huhn,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:17Z,Open,FALSE,kubernetes/Kubernetes,a408aac9897c0494d4328a069e730a0ec2caa12a,,0.00
+137942,Luke Addison,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:18Z,Open,FALSE,kubernetes/Kubernetes,243013854f1f31d8324c268efdb1d4fba2e8be40,,0.00
+137941,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:18Z,Open,FALSE,kubernetes/Kubernetes,a37595c66c66d50affd516fc82003a0bb5053466,,0.00
+137940,Adrian Moisey,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:19Z,Open,FALSE,kubernetes/Kubernetes,669a0d8eb6685daaa33cad3dba35846e9a1a0177,,0.00
+137937,omarbenabdejlil,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:19Z,Open,FALSE,kubernetes/Kubernetes,bf5c985282818c5d2ea241b2baadf44871af33b0,,0.00
+137936,Humble Devassy Chirammal,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:19Z,Open,FALSE,kubernetes/Kubernetes,4dfa4721c50114f24d1c1a8f6490d7cf95bf3c2e,,0.00
+137935,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:20Z,Open,FALSE,kubernetes/Kubernetes,0045c4499391870a7c4748f07c7c7d3fad3a5a0a,,0.00
+137934,philhuan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:20Z,Open,FALSE,kubernetes/Kubernetes,4a7d37c9d0e54e202185534994a954f8be592dc3,,0.00
+137930,Rodrigo Campos,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:21Z,Open,FALSE,kubernetes/Kubernetes,91ac5e5853658ce4a3efe2c4235495ffa36a081c,,0.00
+137928,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:21Z,Open,FALSE,kubernetes/Kubernetes,b970703f70f3d70d73a0157b85b35e2c56e32123,,0.00
+137633,Lucas Käldström,230,StructuralSlop,FALSE,42,antipattern:ncd_anomaly (x2),,0.0000,20,2026-03-31T09:27:21Z,Open,FALSE,kubernetes/Kubernetes,79ffb8021fa2bd41ddd277ea5eba5b92d2d27a2d,,0.00
+137260,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:21Z,Open,FALSE,kubernetes/Kubernetes,f9e6d23016ee3c83a937087316fc600b70a06467,,0.00
+137632,Hemant Kumar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:21Z,Open,FALSE,kubernetes/Kubernetes,0e001ab1a5f1522c2d73ffcab35bf851405379fe,,0.00
+137630,Antoni Zawodny,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:22Z,Open,FALSE,kubernetes/Kubernetes,bef03e1e6176211d8d37e69f3e04f3bc21328490,,0.00
+137629,Stanislav Láznička,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:22Z,Open,FALSE,kubernetes/Kubernetes,70a6b73fd8c5ddf3ce8362f79c129ef7ff37a65e,,0.00
+137627,hoteye,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:22Z,Open,FALSE,kubernetes/Kubernetes,000bb0e7a8be6754a0d76c04f976f499a7b3272a,,0.00
+137626,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:23Z,Open,FALSE,kubernetes/Kubernetes,9d9f4ddd88a4c303c0917b9df5d2bb8a55c27070,,0.00
+137624,Frank Bernhardt,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:23Z,Open,FALSE,kubernetes/Kubernetes,cf92bf110e11f9668049717080b63c77b3269ea1,,0.00
+137623,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:24Z,Open,FALSE,kubernetes/Kubernetes,927f3577c3ad48047f9795aa62cba9db1ebeb950,,0.00
+136984,Carlos Panato,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:27:24Z,Open,FALSE,kubernetes/Kubernetes,f3b756a0cc0289fb809d0eb2e1ffc6403ec10ef1,,0.00
+137622,Manas103,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:24Z,Open,FALSE,kubernetes/Kubernetes,319bac1b1e9f141b9cdfe74ef3376966ea0f210b,,0.00
+137621,Karthik Bhat,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:25Z,Open,FALSE,kubernetes/Kubernetes,1d76d229ab556b26e9e529154ae5a1fdfdaa188d,,0.00
+137927,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:25Z,Open,FALSE,kubernetes/Kubernetes,d8a562b6476439fda82827fe1641dc2e307bc52d,,0.00
+137620,Karthik Bhat,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:25Z,Open,FALSE,kubernetes/Kubernetes,5cf3c4fdd2b5d8d90a64ec91f81163f7cb6318a5,,0.00
+137616,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:25Z,Open,FALSE,kubernetes/Kubernetes,cb407ab5c4c042de9e086858e42b90fe6addf977,,0.00
+137615,Michael Aspinwall,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:26Z,Open,FALSE,kubernetes/Kubernetes,a8d8cb0132474ff9dcbb5f3a031161f1e197e868,,0.00
+137614,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:26Z,Open,FALSE,kubernetes/Kubernetes,fcb2169a3e0c2f7ec51e19648dfc62ffd016d7f6,,0.00
+137612,bishal7679,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:27Z,Open,FALSE,kubernetes/Kubernetes,9488ac9218b12b654c7fa0f7d4277e449a8e78e8,,0.00
+137611,helayoty,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:27Z,Open,FALSE,kubernetes/Kubernetes,744acc427730c8f27b788d20c42a190d0cdd5aea,,0.00
+137610,Joel Speed,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:27Z,Open,FALSE,kubernetes/Kubernetes,765891cc0f3daa6bc091e4ea182535961f6e89c0,,0.00
+137609,Monis Khan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:27Z,Open,FALSE,kubernetes/Kubernetes,5c61dc49744456efff7f6df25cc710c73a2baf98,,0.00
+137608,ermias19,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:28Z,Open,FALSE,kubernetes/Kubernetes,fbe25f4db0fe49a12b2ee94f3d310751505eb643,,0.00
+137607,Hamza,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:28Z,Open,FALSE,kubernetes/Kubernetes,67deec3bfae701dc5ddcea6c79be4b8c1abd43fc,,0.00
+137606,Maciej Wyrzuc,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:28Z,Open,FALSE,kubernetes/Kubernetes,1f15743e4996c3d1797f2fda0c6952d066c1946f,,0.00
+137926,Maciej Szulik,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:28Z,Open,FALSE,kubernetes/Kubernetes,b0ec348c24d879d4456dd840a2e09ec2d1886333,,0.00
+137605,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:28Z,Open,FALSE,kubernetes/Kubernetes,60b32b69d8a0ab00067300b3abce68a1916e475f,,0.00
+137925,Lakshay Oza,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:28Z,Open,FALSE,kubernetes/Kubernetes,69160ae9430402c7eb60b194096cb28ad5b572e9,,0.00
+137604,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:29Z,Open,FALSE,kubernetes/Kubernetes,47ee83a65c81fec8aa94b41b3eb0515df8c5e227,,0.00
+137259,Paco Xu,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:27:29Z,Open,FALSE,kubernetes/Kubernetes,67f0efebf1307ebd9ad3613018e51c549547f67f,,0.00
+137922,Basavaraj PB,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:29Z,Open,FALSE,kubernetes/Kubernetes,2087b2a15465034b4869d9cf519b4cdb74c5bd6c,,0.00
+137601,wangxiang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:29Z,Open,FALSE,kubernetes/Kubernetes,3f02e1152dc2f9ecc60773ef2842799b8a5487c5,,0.00
+137921,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:29Z,Open,FALSE,kubernetes/Kubernetes,946d5ef7b1df161351064949162b938e15c7e30a,,0.00
+137600,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:30Z,Open,FALSE,kubernetes/Kubernetes,0cc4aaa9634680beda8e87ac59699cc2c17eaedc,,0.00
+137919,Ryan Brewster,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:30Z,Open,FALSE,kubernetes/Kubernetes,59b9400ee97a2927827d808ae7f18ad3230e5a47,,0.00
+137597,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:30Z,Open,FALSE,kubernetes/Kubernetes,ee51070ebaddd4ef70403bbc779eb1078a7197e7,,0.00
+137596,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:30Z,Open,FALSE,kubernetes/Kubernetes,4f260c4399574464a79e38b5a4181728be3e389e,,0.00
+137918,Jordan Liggitt,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:30Z,Open,FALSE,kubernetes/Kubernetes,762b1c3f27a153709a89aac19a6152c821736921,,0.00
+137594,RoomWithOutRoof,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:31Z,Open,FALSE,kubernetes/Kubernetes,d37657d79de79259f877549d5b665f49e06a2a01,,0.00
+137917,Jefftree,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:27:31Z,Open,FALSE,kubernetes/Kubernetes,a5b86a60daeb3efa512e55d853eb785807e059d6,,0.00
+137593,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:31Z,Open,FALSE,kubernetes/Kubernetes,eea86f1f215eec109267bf323fc8080cc11c996d,,0.00
+137916,Kevin Hannon,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:31Z,Open,FALSE,kubernetes/Kubernetes,3c91eba80c35d85ae3669660baac3eb0e9376a92,,0.00
+137592,ionodeionode,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:31Z,Open,FALSE,kubernetes/Kubernetes,6a93cd3e336d5e6b7bba99c88862076d16647bb2,,0.00
+137914,haltandcatchwater,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:31Z,Open,FALSE,kubernetes/Kubernetes,7bf447924858bb769f00267bb0a9940caf441019,,0.00
+137591,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:32Z,Open,FALSE,kubernetes/Kubernetes,ec58d1865dfb4bf4cd7fc66225a84085469aeeed,,0.00
+137911,Troy Chiu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:32Z,Open,FALSE,kubernetes/Kubernetes,b2c898eadfba35d3fecb66486c30aff184f182ff,,0.00
+136983,Carlos Panato,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:27:32Z,Open,FALSE,kubernetes/Kubernetes,e4aef7c3154a99b9de0bd786e762ebd209480d4e,,0.00
+137590,ionodeionode,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:32Z,Open,FALSE,kubernetes/Kubernetes,299070291a3e0221743a5e21950be966c357ffb6,,0.00
+137910,Sean Sullivan,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:27:32Z,Open,FALSE,kubernetes/Kubernetes,82c4ba570894920bdf92408999712abff59226a3,,0.00
+136982,Carlos Panato,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:33Z,Open,FALSE,kubernetes/Kubernetes,634d1f00ab480583005fcf46f9dbf308fc3d629d,,0.00
+137589,ionodeionode,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:33Z,Open,FALSE,kubernetes/Kubernetes,16ef2c3f977a7bb8fbf63d91a96a456736162770,,0.00
+137909,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:33Z,Open,FALSE,kubernetes/Kubernetes,33724b9a863908be9f781cce9250a77ad5869193,,0.00
+137908,Konrad Kaim,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:33Z,Open,FALSE,kubernetes/Kubernetes,f76e06d9f4d4f117a62df80d2344dd6887b6953a,,0.00
+137588,ionodeionode,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:33Z,Open,FALSE,kubernetes/Kubernetes,c496d797588de5a27fbb376c1f8499ad0671772f,,0.00
+136981,Maciej Szulik,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:33Z,Open,FALSE,kubernetes/Kubernetes,c2bf995e96d11e164cc2e4898c1a706f60f41e0a,,0.00
+137587,Tim Hockin,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:34Z,Open,FALSE,kubernetes/Kubernetes,58bb17adcdddf5bd82cff36b1ca28e4bd6c078e7,,0.00
+136980,Maciej Wyrzuc,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:34Z,Open,FALSE,kubernetes/Kubernetes,ee5e2b1ec108cce2e4c8dc21fa450153b2a216af,,0.00
+137907,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:34Z,Open,FALSE,kubernetes/Kubernetes,3914b56279376b6d2d6c2e5ba846d13e29f16439,,0.00
+137586,Yuan Wang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:34Z,Open,FALSE,kubernetes/Kubernetes,99f9875dd2523d243c1c707e7b45c3ed88ce6e7d,,0.00
+137906,Anish Ramasekar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:34Z,Open,FALSE,kubernetes/Kubernetes,f5d48853c511a99d3e8a734bce5a7926f7bdfdfb,,0.00
+137904,Maciej Szulik,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:34Z,Open,FALSE,kubernetes/Kubernetes,f88289dc01df027a0ca147392aa6a4689b8f2f7f,,0.00
+136977,Predrag Knezevic,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:34Z,Open,FALSE,kubernetes/Kubernetes,65a2a618684b3eec64177f0a7a5983c84ef203ae,,0.00
+137585,Yuan Wang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:34Z,Open,FALSE,kubernetes/Kubernetes,4fbd4aac8411afd912591661260b76f025f53c78,,0.00
+137898,bells17,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:35Z,Open,FALSE,kubernetes/Kubernetes,ca0fbba844fcd25530535cf8762e2458778e7dff,,0.00
+137584,Qi Wang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:35Z,Open,FALSE,kubernetes/Kubernetes,f1ccd2d8aae47ee36994ee4e92462f00a3f2146b,,0.00
+137897,Jon Huhn,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:35Z,Open,FALSE,kubernetes/Kubernetes,61cf993c6b0d6fd8f90a689f9674c5fb62c8a089,,0.00
+137583,Charles Wong,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:35Z,Open,FALSE,kubernetes/Kubernetes,29b3ee3c4ddafe37f6734ece21ec1fafef9bfd2b,,0.00
+137896,Yashasvi Misra,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:35Z,Open,FALSE,kubernetes/Kubernetes,fb44698396b98dbe48a51cf819c77bbea08575f8,,0.00
+137892,nagasrisai,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:27:35Z,Open,FALSE,kubernetes/Kubernetes,c38de1410ab4308ec70ef898efa07f4e3db7dffc,,0.00
+137890,Ashutosh Ajay Shukla,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:36Z,Open,FALSE,kubernetes/Kubernetes,186b15347eea94968ee8b2064d6ad3027a18fd24,,0.00
+137258,Paco Xu,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:27:36Z,Open,FALSE,kubernetes/Kubernetes,1e54c34d71bb2fcd77ed530e526fcec656c9c470,,0.00
+137889,Sohan Kunkerkar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:36Z,Open,FALSE,kubernetes/Kubernetes,e3849e2b55f4f0911d88960624495a819c534a40,,0.00
+137582,Ben Luddy,20,StructuralSlop,FALSE,4,,,0.0000,20,2026-03-31T09:27:36Z,Open,FALSE,kubernetes/Kubernetes,33bde11a8a57b7d5bba3f5c39c6072d8762292e0,,0.00
+137581,Aaron Prindle,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:36Z,Open,FALSE,kubernetes/Kubernetes,3ad0cbc070f1e821a5e89ef241db11cdcd52a0f4,,0.00
+137888,Ania Borowiec,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:36Z,Open,FALSE,kubernetes/Kubernetes,ecaa2348de0cfd02fd494f12ce4264aca918fa23,,0.00
+137887,helayoty,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:37Z,Open,FALSE,kubernetes/Kubernetes,757fa93bffb1af9e9d8a7ed3682aa70dfdc537cb,,0.00
+137580,vinayakray19,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:37Z,Open,FALSE,kubernetes/Kubernetes,21c62161163bb2f269990d34329a52e9576152bb,,0.00
+137579,Aaron Prindle,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:37Z,Open,FALSE,kubernetes/Kubernetes,4e1d5074384a42823d7c62a3fee15f4ae5b50a2c,,0.00
+137576,Anish Ramasekar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:38Z,Open,FALSE,kubernetes/Kubernetes,ac620dc23ba32ed88ab73cb8dce713f4d139b73a,,0.00
+137574,Sergey Kanzhelev,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:38Z,Open,FALSE,kubernetes/Kubernetes,9f73dfcc5fbd647306b66fcc9d7a0899803ae6f8,,0.00
+137572,Babur Ayanlar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:39Z,Open,FALSE,kubernetes/Kubernetes,4c796ec2eee41acf88a788d40a1a73d45350faf0,,0.00
+137257,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:39Z,Open,FALSE,kubernetes/Kubernetes,1c0c911c3ca47a49bed33813052b1610b47464b8,,0.00
+137256,Marek Siarkowicz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:39Z,Open,FALSE,kubernetes/Kubernetes,b4108860f354e300d87f50fcf60f1b57c48b67f5,,0.00
+137255,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:40Z,Open,FALSE,kubernetes/Kubernetes,620c1b6305903ccd0b2904a77d812086a6f3d3ee,,0.00
+137254,Michael Aspinwall,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:40Z,Open,FALSE,kubernetes/Kubernetes,c8e8bd5085d61138270f9660e09f314372bf1eda,,0.00
+137885,George Angel,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:40Z,Open,FALSE,kubernetes/Kubernetes,570f471d7cb48d9856c8aeeb1090c273a507158f,,0.00
+137253,S J Tharun,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:41Z,Open,FALSE,kubernetes/Kubernetes,d7e8ee8cfdecea30cc511cbef9b1a11ebcee5fba,,0.00
+137884,Ijas Ahammed,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:41Z,Open,FALSE,kubernetes/Kubernetes,f433145959e61eb815e2a4bde8089b0db9ff2f4c,,0.00
+137252,Chandan Maurya,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:41Z,Open,FALSE,kubernetes/Kubernetes,e54eef10d1b79b5ea13101ff2df198a9981bef30,,0.00
+137883,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:41Z,Open,FALSE,kubernetes/Kubernetes,5194ccea4a43117d9d2fa7096190a71ceebd7893,,0.00
+137251,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:42Z,Open,FALSE,kubernetes/Kubernetes,a542dc586abe326e089f164ccb4a52f1af6c47ac,,0.00
+137250,杨军10092085,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:42Z,Open,FALSE,kubernetes/Kubernetes,8b15c39798c5dc6aa2a3ca29a1557a245fae66dd,,0.00
+137249,haosenwang1018,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:27:42Z,Open,FALSE,kubernetes/Kubernetes,753eb3fb1a382b2e9a6f1c80e259f4b7229a7532,,0.00
+137248,Sergey Kanzhelev,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:43Z,Open,FALSE,kubernetes/Kubernetes,2411af44e75476a5b072a02e80c3f31c8726afa0,,0.00
+137881,pranshul gupta,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:43Z,Open,FALSE,kubernetes/Kubernetes,552be05577071fd397bb67e4bb5e406f73d0c7c4,,0.00
+137247,Ludovic Temgoua Abanda,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:43Z,Open,FALSE,kubernetes/Kubernetes,52a3eb8074df68b294bc36e8160dfa634c64db4b,,0.00
+137879,Ed Bartosh,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:27:43Z,Open,FALSE,kubernetes/Kubernetes,abf90cb027d2c58d17ee7adb8621b88b0ef5fae3,,0.00
+137246,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:44Z,Open,FALSE,kubernetes/Kubernetes,46fbc15b11534453a904b9bf77cded00f2b58a32,,0.00
+136976,Antoni Zawodny,280,StructuralSlop,FALSE,50,antipattern:ncd_anomaly (x3),,0.0000,20,2026-03-31T09:27:44Z,Open,FALSE,kubernetes/Kubernetes,9c1e30da14153e68a3b3da5e27429bb10aff507c,,0.00
+137878,Antonio Ojea,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:44Z,Open,FALSE,kubernetes/Kubernetes,519e7f8df3de1a2d75e5941a743f3056e66c2bad,,0.00
+137245,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:44Z,Open,FALSE,kubernetes/Kubernetes,d11d54dc5066c4a90dc7a051ee9f6fe055e06729,,0.00
+137876,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:44Z,Open,FALSE,kubernetes/Kubernetes,67c57b507a808484dbb2d8ffe4c2c4633d232e97,,0.00
+136975,Sunyanan Choochotkaew,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:44Z,Open,FALSE,kubernetes/Kubernetes,a925ad257b8102b741a69c0b01c6192d0edd4924,,0.00
+137875,ozalakshay,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:27:45Z,Open,FALSE,kubernetes/Kubernetes,a52a4e57669e8fcca02c6b16403e6dfe26c964e2,,0.00
+137873,yangzhen,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:27:45Z,Open,FALSE,kubernetes/Kubernetes,522b3f46783d678fd46aa00ec49d729a2fae0c3c,,0.00
+137871,crawfordxx,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:45Z,Open,FALSE,kubernetes/Kubernetes,6ecf0d400efc85b4099b3effe1b2b0ed3c4795f5,,0.00
+137870,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:46Z,Open,FALSE,kubernetes/Kubernetes,57eb99dbb8756ad9b0fa86b2fd79b902028f255b,,0.00
+136974,JaeguKim,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:46Z,Open,FALSE,kubernetes/Kubernetes,111c4bdcf5aaf79560960303d02799dcc33a50f8,,0.00
+137869,杨军10092085,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:46Z,Open,FALSE,kubernetes/Kubernetes,aa9e4887fa37e5fcf2d986e74b815edf3c18566c,,0.00
+137244,Amritansh Amritansh,60,Critical,FALSE,2,"security:tls_verification_bypass — `InsecureSkipVerify: true` disables TLS certificate verification entirely, enabling MitM attacks; see CVE-2022-27664, CVE-2023-29409; remove this field or set it to `false` (line=3)",,0.0000,150,2026-03-31T09:27:46Z,Open,FALSE,kubernetes/Kubernetes,1c99098a7c309f0de58dcf75adaf5f2ebb0ef210,,0.00
+136973,Arda Güçlü,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:46Z,Open,FALSE,kubernetes/Kubernetes,94047f3cfb7ef497995ccbc27df17254bdb8401d,,0.00
+137867,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:47Z,Open,FALSE,kubernetes/Kubernetes,5204f8e82d0977cd67ee3a13e843760cc0509c70,,0.00
+137243,Michael Aspinwall,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:47Z,Open,FALSE,kubernetes/Kubernetes,008b92e0f6b749d07ab734a524720e8550f69fa5,,0.00
+137866,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:47Z,Open,FALSE,kubernetes/Kubernetes,ec6d65e33397e0739800a64d0fb32f8f9407b045,,0.00
+136971,Sunyanan Choochotkaew,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:47Z,Open,FALSE,kubernetes/Kubernetes,e1a7952a6c164855bcf827432b4e70da8569b60d,,0.00
+137242,ChengHao Yang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:47Z,Open,FALSE,kubernetes/Kubernetes,ba277219e3b7c44f7a9f742d0647ef50c2d07711,,0.00
+137864,yongruilin,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:47Z,Open,FALSE,kubernetes/Kubernetes,24c1eb237d7a01421831d3cff668bf6fe04589ad,,0.00
+137571,Wei Fu,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:27:47Z,Open,FALSE,kubernetes/Kubernetes,40cd0abf43c506075c41658dfad629a40cb03f40,,0.00
+137862,Hemant Kumar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:47Z,Open,FALSE,kubernetes/Kubernetes,00d3cb1c5a7f1d6911247da8b4d6f26ca21a0e43,,0.00
+136970,Praveen M,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:48Z,Open,FALSE,kubernetes/Kubernetes,ab6221517fa877b5571d519f981d2367c2f1cb3f,,0.00
+137861,Jon Huhn,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:48Z,Open,FALSE,kubernetes/Kubernetes,30575cd184febf33345ddff83493c3840b161241,,0.00
+137241,Mohammed Afridi,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:48Z,Open,FALSE,kubernetes/Kubernetes,fea4f44bf7181d49b71a870c014b8ab229099a6e,,0.00
+137856,Adrian Moisey,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:48Z,Open,FALSE,kubernetes/Kubernetes,0fc32838ffae4e8ee9ccc8a615c52d36157b1ecb,,0.00
+137854,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:49Z,Open,FALSE,kubernetes/Kubernetes,3bd92acb43b9f9d0abcda864bdfc70b644df1fce,,0.00
+137240,yykkibbb,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:49Z,Open,FALSE,kubernetes/Kubernetes,84b451715897972d28c66d89a10ce4d602ff0805,,0.00
+136969,George Angel,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:49Z,Open,FALSE,kubernetes/Kubernetes,c8365bdc9c908d246977d488be251bc40c6d8158,,0.00
+137852,Antonio Ojea,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:49Z,Open,FALSE,kubernetes/Kubernetes,d4913ecba2f3c426257515c1de6c668d21ea7079,,0.00
+137238,Ian Wienand,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:27:49Z,Open,FALSE,kubernetes/Kubernetes,a8696458ea9b07ec16dc21933fef6973d5f9026b,,0.00
+137850,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:49Z,Open,FALSE,kubernetes/Kubernetes,298629e1c64ad666a81fb27d862ebab60894ff15,,0.00
+137849,Bryant Biggs,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:50Z,Open,FALSE,kubernetes/Kubernetes,56cd74d879f1ba11aadcff95326f17a1cc2c82ef,,0.00
+136968,dwbcz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:50Z,Open,FALSE,kubernetes/Kubernetes,55342d662176156a8d85dd49acfcf0c9ec02e19d,,0.00
+137235,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:51Z,Open,FALSE,kubernetes/Kubernetes,aee4ca0ee8c5ba01b773fccfb033d94e1605c8c4,,0.00
+137847,shwetha-s-poojary,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:51Z,Open,FALSE,kubernetes/Kubernetes,467ce9c6cd357d9c24159579eea3608173c1493b,,0.00
+137846,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:51Z,Open,FALSE,kubernetes/Kubernetes,d6f0260c7f23606bca3454715dfff8b3b8727a5e,,0.00
+137233,Your Name,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:52Z,Open,FALSE,kubernetes/Kubernetes,95a17bf288173b14c3ede47ca19f08e3cee346a4,,0.00
+136967,Tobias Works Tech,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:27:52Z,Open,FALSE,kubernetes/Kubernetes,8b028b96054090b1bc4c3f8901e84a874dcc7ddd,,0.00
+137845,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:52Z,Open,FALSE,kubernetes/Kubernetes,69e44cbee11206f3e5ec61c08620a610c08ffffa,,0.00
+136966,Yuan Wang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:52Z,Open,FALSE,kubernetes/Kubernetes,906134cee96f7fb0fe3aeab1d7cf32de09138751,,0.00
+137231,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:52Z,Open,FALSE,kubernetes/Kubernetes,a7d8e3a3724eac5abcf57e04bf25a0259030731e,,0.00
+136965,Yuan Wang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:53Z,Open,FALSE,kubernetes/Kubernetes,f33a2767aa2573d719b6913f1ff412da326088a4,,0.00
+137844,Lakshay Oza,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:53Z,Open,FALSE,kubernetes/Kubernetes,7d7d8a6bfdd4974e5c79c5b5a2c126546f93a316,,0.00
+136964,Yuan Wang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:53Z,Open,FALSE,kubernetes/Kubernetes,cf33d3ace34004728c046ba7fcbc352db5795ee6,,0.00
+137230,Your Name,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:53Z,Open,FALSE,kubernetes/Kubernetes,d1263894b2496a37b54a63de601a83505500e783,,0.00
+137843,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:53Z,Open,FALSE,kubernetes/Kubernetes,a27021081d03e855f70d40effc96e1a73b1b9910,,0.00
+136963,Yuan Wang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:53Z,Open,FALSE,kubernetes/Kubernetes,b000df29ef7ba38870aa4dfccfb993f2522fa3d6,,0.00
+137838,Abhijit Hoskeri,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:53Z,Open,FALSE,kubernetes/Kubernetes,c07f3ebbde87361854c226c58ae96f8a500ff6fa,,0.00
+137836,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:54Z,Open,FALSE,kubernetes/Kubernetes,6d7dca82c41044c5b5b4239bd871d9c0dca0607c,,0.00
+136961,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:54Z,Open,FALSE,kubernetes/Kubernetes,6da6c049c81c70cb40518fde60226dd3d6c2a8e1,,0.00
+137835,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:54Z,Open,FALSE,kubernetes/Kubernetes,608be1252a42202f6a3848bef93200b3982a55e4,,0.00
+136960,zylxjtu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:54Z,Open,FALSE,kubernetes/Kubernetes,e6bea155c582846cfc43bf77ebc342b4cb83c637,,0.00
+137229,Adarsh Kumar Yadav,10,StructuralSlop,FALSE,0,antipattern:ncd_anomaly,,0.0000,20,2026-03-31T09:27:54Z,Open,FALSE,kubernetes/Kubernetes,5c21ae0391072babd8f06ace2340c521825663a0,,0.00
+137833,uno/hurtki,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:55Z,Open,FALSE,kubernetes/Kubernetes,bfd28099b56752d47580ff9bc085c4b8687cc819,,0.00
+137570,Wei Fu,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:27:55Z,Open,FALSE,kubernetes/Kubernetes,da50ffde1721742144f58f71e44dabd44e7c101e,,0.00
+137227,Amritansh Amritansh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:55Z,Open,FALSE,kubernetes/Kubernetes,fed0dfbc5216e59139a7fc2eeb29ecd3a84f0ff6,,0.00
+136959,Natasha Sarkar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:55Z,Open,FALSE,kubernetes/Kubernetes,d25c688bf7642eace34df06bf835832c4fdfbea5,,0.00
+137226,Ondra Kupka,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:56Z,Open,FALSE,kubernetes/Kubernetes,911a61d050ef8220a08595706d3dd0274ee64abb,,0.00
+137832,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:56Z,Open,FALSE,kubernetes/Kubernetes,1a24ab3e1fcf5f6da47c850edf2364b37f19b441,,0.00
+137831,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:57Z,Open,FALSE,kubernetes/Kubernetes,0d2c2cf5b2e8a088f1f8d84852c20256ef477125,,0.00
+137225,joshjms,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:57Z,Open,FALSE,kubernetes/Kubernetes,9c00b4c1f514b4a748cea40dfe13585f215072a6,,0.00
+137830,SOVAN BHAKTA,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:57Z,Open,FALSE,kubernetes/Kubernetes,b556c1e9e90432f4b9de0e2187ff8ac1e0a12d7e,,0.00
+137829,Bryant Biggs,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:58Z,Open,FALSE,kubernetes/Kubernetes,2231f9bf510e41292d4ec5571eac2b6c6b0be9f8,,0.00
+137224,Ondra Kupka,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:58Z,Open,FALSE,kubernetes/Kubernetes,a34456319ddb326ddaa13d2fac17f9c18ef38141,,0.00
+137827,Sergey Kanzhelev,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:58Z,Open,FALSE,kubernetes/Kubernetes,70793b760c99b6f9142a33acc330aafdf7b7a826,,0.00
+137822,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:27:59Z,Open,FALSE,kubernetes/Kubernetes,5516d8de947f338b2972d96e8b43a9abfc88cee9,,0.00
+137820,Lukasz Wojciechowski,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:00Z,Open,FALSE,kubernetes/Kubernetes,0b17878158b4f4349a631e539ef4c5d4bc358c6d,,0.00
+137818,Yaswanth Majety,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:01Z,Open,FALSE,kubernetes/Kubernetes,5280dd685d664ea1e5c96d659bf15bf8a2894665,,0.00
+137223,nispriha,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:02Z,Open,FALSE,kubernetes/Kubernetes,2433382b1873fd64eaafa421600f9992c3eeb3b8,,0.00
+137816,Hemant Kumar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:02Z,Open,FALSE,kubernetes/Kubernetes,4c591590ba8275cc5ba22c3e1757ed471faa7a07,,0.00
+137569,Wei Fu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:02Z,Open,FALSE,kubernetes/Kubernetes,b57e146aec744a75c8f254896a0caf001ced479b,,0.00
+137815,Oluwatobi Mustapha,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:03Z,Open,FALSE,kubernetes/Kubernetes,efec03d93fd188d5692fe5a3ede6abfd524401e3,,0.00
+137567,root,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:03Z,Open,FALSE,kubernetes/Kubernetes,7272e94300436b9e7a0ff45428bfb6c26bd2e019,,0.00
+137221,bishal7679,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:03Z,Open,FALSE,kubernetes/Kubernetes,6256cef06e985d60427662e9b6dc79d15d89812b,,0.00
+137814,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:03Z,Open,FALSE,kubernetes/Kubernetes,89bd53b0a90f20b2ab1cba267fa1dd5286de2eb9,,0.00
+137566,杨军10092085,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:03Z,Open,FALSE,kubernetes/Kubernetes,df6ec6d4e8dc0e13b06b587a813ab176ec48ce2b,,0.00
+137813,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:04Z,Open,FALSE,kubernetes/Kubernetes,a4fe5e0295b68b640595b61921fcbad9ea47daf1,,0.00
+137564,Praveen M,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:04Z,Open,FALSE,kubernetes/Kubernetes,81380fd39905fcb997313727d9de5298ef88111e,,0.00
+137220,Francesco Romani,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:04Z,Open,FALSE,kubernetes/Kubernetes,efd6f8b75dae23b04c52a2577a1294c80aaf786b,,0.00
+137812,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:04Z,Open,FALSE,kubernetes/Kubernetes,b2050d1e609046f6709c76d38191760ea71dbbb3,,0.00
+137563,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:04Z,Open,FALSE,kubernetes/Kubernetes,5782e1e26d93abf4ed2cb788cf7057a40cd616f4,,0.00
+137811,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:05Z,Open,FALSE,kubernetes/Kubernetes,ae79025a326e8aacb97d0fec380bd034af9f28c8,,0.00
+137217,Stanislav Láznička,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:05Z,Open,FALSE,kubernetes/Kubernetes,62e9425ae0d7b884a30a2bdb3f8c061f4457eb8e,,0.00
+137562,Maciej Wyrzuc,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:05Z,Open,FALSE,kubernetes/Kubernetes,33af82add04eccdb55dc6eec6541b80ddb1daa8e,,0.00
+137216,Maciej Skoczeń,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:05Z,Open,FALSE,kubernetes/Kubernetes,912bf9c4ef50c6cfdf15e6a9a75ab5c032644afb,,0.00
+137561,Ed Bartosh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:05Z,Open,FALSE,kubernetes/Kubernetes,aa731ab5c0cc822821f1b543449d634fa99f34d5,,0.00
+137810,pranshul gupta,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:06Z,Open,FALSE,kubernetes/Kubernetes,8317aa8d5332adc6927e9cc29f71b5125a076112,,0.00
+137559,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:06Z,Open,FALSE,kubernetes/Kubernetes,c8d8582f22bcd24dfe8c81b765fd9bbc5f7a4152,,0.00
+137558,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:06Z,Open,FALSE,kubernetes/Kubernetes,3f549d862cb33cef81f5fcf11ef3ebe1266e3d47,,0.00
+137555,Natasha Sarkar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:07Z,Open,FALSE,kubernetes/Kubernetes,7dee4a262f1b93df4a3abac6d6cf9309cd96b73d,,0.00
+137553,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:07Z,Open,FALSE,kubernetes/Kubernetes,3c2c01d51dc3755d8bffaa15d1fa9ce915c1d3d9,,0.00
+137552,Kevin Hannon,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:07Z,Open,FALSE,kubernetes/Kubernetes,c7ca6b9cfef91db29bce4d28e2889335fd1b8e5b,,0.00
+137215,Adarsh Kumar Yadav,15,StructuralSlop,FALSE,1,antipattern:ncd_anomaly,,0.0000,20,2026-03-31T09:28:08Z,Open,FALSE,kubernetes/Kubernetes,3e659fab18dec49bff1ebb5ddf2e5fd34d0ca302,,0.00
+137213,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:09Z,Open,FALSE,kubernetes/Kubernetes,fc53227b9004b1c6a6088603510b954974b4163b,,0.00
+136958,Joe Betz,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:28:09Z,Open,FALSE,kubernetes/Kubernetes,de4e04baf6e2e4b8e70cb01f1bb27e2189f4a0b4,,0.00
+137212,Michael Aspinwall,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:09Z,Open,FALSE,kubernetes/Kubernetes,f18f0df7feb87b60e6e31ae08009ee4d433ff9e2,,0.00
+137551,Conner Crosby,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:09Z,Open,FALSE,kubernetes/Kubernetes,701a720ce36f01ac48acab2afe86c23c74b516e5,,0.00
+137211,Your Name,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:10Z,Open,FALSE,kubernetes/Kubernetes,dc4b3beeb04d8d21b8e7c6c41e09abe7c06139af,,0.00
+137550,KhushAhuja,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:10Z,Open,FALSE,kubernetes/Kubernetes,efddaf6561f2bbcc85e832f97848e75d36d57642,,0.00
+137548,ozalakshay,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:10Z,Open,FALSE,kubernetes/Kubernetes,c4171f87af7a7791b4ef6133ba097993b5a1cf97,,0.00
+137210,Michael Aspinwall,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:10Z,Open,FALSE,kubernetes/Kubernetes,61d0dd30fb7865f64cadca142f9a3e8a844e7a2f,,0.00
+137547,kita456,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:11Z,Open,FALSE,kubernetes/Kubernetes,a8ebac6b586211d98d470ea4ce83e7b240bd4b9a,,0.00
+137208,KhushAhuja,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:11Z,Open,FALSE,kubernetes/Kubernetes,05a9cef1184c98ba07886d4a2e004fd772127aa7,,0.00
+137546,Lionel Jouin,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:11Z,Open,FALSE,kubernetes/Kubernetes,49a115931c0ce86ea0f07fee378f0022b4d4a2f5,,0.00
+137545,rohansood10,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:11Z,Open,FALSE,kubernetes/Kubernetes,3ef7f63d472530da4607fbaa85be73ab89191532,,0.00
+137544,Jose Valdes,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:12Z,Open,FALSE,kubernetes/Kubernetes,b12bcfda036fe71799d92bcb0f41b557df7d33cb,,0.00
+137543,kita456,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:12Z,Open,FALSE,kubernetes/Kubernetes,bc5302ec93b280d2816522b8a4b9b41e0b24f965,,0.00
+137540,04cb,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:12Z,Open,FALSE,kubernetes/Kubernetes,6fba46edbced3e9256f3d761f9bea879ccdbe676,,0.00
+137538,hoteye,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:13Z,Open,FALSE,kubernetes/Kubernetes,37c7a311da3bae4118e72cf33367a914e55a7f4c,,0.00
+137537,Mujib Ahasan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:13Z,Open,FALSE,kubernetes/Kubernetes,3cd3f378610f0e56d75fdeae23a8141cc8934059,,0.00
+137535,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:13Z,Open,FALSE,kubernetes/Kubernetes,6ebabf319899cc0aaad39a252135bcf19b62948d,,0.00
+137534,Tim Rozet,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:14Z,Open,FALSE,kubernetes/Kubernetes,3347d13dcca1a198e3b4671f9aa7a1bc2527d4da,,0.00
+137533,ChengHao Yang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:14Z,Open,FALSE,kubernetes/Kubernetes,90912e6e100351e373ee003c8ff3a1f060e59c5f,,0.00
+137204,Lucas Käldström,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:14Z,Open,FALSE,kubernetes/Kubernetes,5e0cc4ecaac80857ebb8e32ef7a2d853c28a2bbb,,0.00
+137531,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:14Z,Open,FALSE,kubernetes/Kubernetes,1f2b70a043ec27f19b5f294b55a4fad24a0ffe2a,,0.00
+137809,Alessio Attilio,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:28:15Z,Open,FALSE,kubernetes/Kubernetes,b5f44064ef3400ee3f0df35d7c7b57bd7fb25c1e,,0.00
+137203,Antoni Zawodny,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:15Z,Open,FALSE,kubernetes/Kubernetes,08b1f485e5fea126e257dc0eb8c12e90b7402e31,,0.00
+137530,Cara Yao,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:15Z,Open,FALSE,kubernetes/Kubernetes,6a31c1ac33c3b42104dce73a3d5d11be8bf5c214,,0.00
+137202,Marek Siarkowicz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:15Z,Open,FALSE,kubernetes/Kubernetes,8ec951bf107b2365862607e1751e7ca98835350f,,0.00
+137529,hoteye,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:15Z,Open,FALSE,kubernetes/Kubernetes,b8b5b60d9e949f95e57c92faa2c0e31d291eeac0,,0.00
+137201,Bartosz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:16Z,Open,FALSE,kubernetes/Kubernetes,f50ae7284ae361c350f86fedae192beae1925d1c,,0.00
+137200,Antoni Zawodny,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:16Z,Open,FALSE,kubernetes/Kubernetes,ee5f014e515c9871814dab8cc59606a53b4b3a61,,0.00
+137528,peter-luminova,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:16Z,Open,FALSE,kubernetes/Kubernetes,03a52551845d514ffbd6f569c55e8dda997875bf,,0.00
+136957,Joe Betz,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:28:16Z,Open,FALSE,kubernetes/Kubernetes,160e36d5c4f7890f395c01190fcc4451a16169e5,,0.00
+137527,cloorc,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:17Z,Open,FALSE,kubernetes/Kubernetes,72791a49317aecd7fb9508f67949894c8e711b77,,0.00
+137199,harshil562,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:17Z,Open,FALSE,kubernetes/Kubernetes,e23c287577cc7f7c835b55b002c63cc6f83a4e70,,0.00
+137198,Rohit Verma,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:18Z,Open,FALSE,kubernetes/Kubernetes,6942261bf4b9e51150f06cd4e01999b31286be52,,0.00
+136955,Abhai Kollara,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:18Z,Open,FALSE,kubernetes/Kubernetes,19be9ed4ed2e79adb744daebc2b6cabc718618f0,,0.00
+137525,cloorc,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:28:18Z,Open,FALSE,kubernetes/Kubernetes,10e8bbef3a21de77e5e348003c9a58bb30b42ce3,,0.00
+137197,Rohit Verma,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:18Z,Open,FALSE,kubernetes/Kubernetes,2b3e67284b14d54fe86f9745584ec3672578c015,,0.00
+136954,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:18Z,Open,FALSE,kubernetes/Kubernetes,9f8eca15667dad7d32acac621e570c235e7688d0,,0.00
+137524,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:18Z,Open,FALSE,kubernetes/Kubernetes,e78f8511775cd040a9cf587bcf8d8dbe51cfd43c,,0.00
+137523,Monis Khan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:19Z,Open,FALSE,kubernetes/Kubernetes,8a154c3d39b4e3a48baac9f5dbd8e0b0ab55e05f,,0.00
+136953,Your Name,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:19Z,Open,FALSE,kubernetes/Kubernetes,7291cd69291b10085659cd02d47da9c27c4a9990,,0.00
+137194,Maciej Skoczeń,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:19Z,Open,FALSE,kubernetes/Kubernetes,1a1d4f60a8b7f69c11f3c291c33bbe8833d8e9f5,,0.00
+137522,Brian Pursley,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:19Z,Open,FALSE,kubernetes/Kubernetes,1122317a30fdcf862dd75e9d13477235d561dfee,,0.00
+137521,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:19Z,Open,FALSE,kubernetes/Kubernetes,21006ff248d8cd5643754d25ccfdb2e10f34fffc,,0.00
+137192,Kevin Hannon,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:19Z,Open,FALSE,kubernetes/Kubernetes,b26954bc0fdfd8f00a704a1c9c7628c397b6f439,,0.00
+136952,Damien Grisonnet,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:20Z,Open,FALSE,kubernetes/Kubernetes,22706b7bdf4b0af008d77de36dd86c879b0ab71b,,0.00
+137519,Luis Correia,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:20Z,Open,FALSE,kubernetes/Kubernetes,d8a9f834401a288ceccb5cb5366a17af405bb036,,0.00
+137518,Luis Correia,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:20Z,Open,FALSE,kubernetes/Kubernetes,f987d3f487606f63d83a4f12240ecc9428d21b39,,0.00
+136951,zylxjtu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:20Z,Open,FALSE,kubernetes/Kubernetes,a34e0b242e69b51313799d125cef8b0f8a7539b5,,0.00
+137191,Shingo Omura,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:20Z,Open,FALSE,kubernetes/Kubernetes,aa118a464f230fd2fb68e72b199ba53bb6fe9138,,0.00
+137517,Luis Correia,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:20Z,Open,FALSE,kubernetes/Kubernetes,170c45c376cd1dc093640db5941e1111247a312f,,0.00
+137190,Shingo Omura,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:21Z,Open,FALSE,kubernetes/Kubernetes,627ac57e367931ba2ce61324ed16798c82b5c737,,0.00
+137516,Luis Correia,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:21Z,Open,FALSE,kubernetes/Kubernetes,43f9586f4cedb0a2f3ab67b63f156d7cbd507ed8,,0.00
+136949,Stefan Bueringer,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:21Z,Open,FALSE,kubernetes/Kubernetes,adea4ea111f2f1b2290d80b70839df2a5a69ce15,,0.00
+137515,vinayakray19,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:21Z,Open,FALSE,kubernetes/Kubernetes,76f00c472af06121056ebec80159134026a1f50f,,0.00
+137189,dhruv7539,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:21Z,Open,FALSE,kubernetes/Kubernetes,3ed316397734e59e9a39c662f70de1b86192db17,,0.00
+137514,vinayakray19,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:21Z,Open,FALSE,kubernetes/Kubernetes,302dc23d8d94d7dc8039b8210f9d8de215c95c00,,0.00
+136946,machichima,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:22Z,Open,FALSE,kubernetes/Kubernetes,cd1d4d9a2d26a69bb6611f4b28e3ac318c963e2e,,0.00
+136945,Arda Güçlü,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:22Z,Open,FALSE,kubernetes/Kubernetes,ccd53e4eebb9e5b4daaaf7d125e4434517d887af,,0.00
+137808,Alessio Attilio,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:28:22Z,Open,FALSE,kubernetes/Kubernetes,77ba3a841e7cb6c6b99f357b2502f6f86105ca2a,,0.00
+137187,galal-hussein,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:23Z,Open,FALSE,kubernetes/Kubernetes,cf34f572df8ef3f60a754d9c65552b95caadb786,,0.00
+136944,Bartosz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:23Z,Open,FALSE,kubernetes/Kubernetes,09379fbba7304fda2b50e9287b65ba6ef8436cce,,0.00
+136942,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:23Z,Open,FALSE,kubernetes/Kubernetes,59fdced7643d9a67e5962c49d16a38cd32ae5496,,0.00
+136941,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:24Z,Open,FALSE,kubernetes/Kubernetes,6c0f4f30cb2f803d8495203409538a97c15eed7d,,0.00
+137186,Ludo van Orden,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:24Z,Open,FALSE,kubernetes/Kubernetes,3e6f52078d58f0c1ac59bf3537e82b7ff408419e,,0.00
+136939,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:25Z,Open,FALSE,kubernetes/Kubernetes,29e92367db0cedc10523fedd340e55efb0e67b4d,,0.00
+137513,Lucas Käldström,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:25Z,Open,FALSE,kubernetes/Kubernetes,2d436d943a107ffa89ad7da0805ac3faecdb54ac,,0.00
+136937,Lukasz Szaszkiewicz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:26Z,Open,FALSE,kubernetes/Kubernetes,ba60b42c12d2185aa1204ea0121cd5586ef93b79,,0.00
+137511,vinayakray19,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:26Z,Open,FALSE,kubernetes/Kubernetes,663ed59bd0570cbc42524b897de7563da439a0fa,,0.00
+137510,vinayakray19,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:26Z,Open,FALSE,kubernetes/Kubernetes,de479235c17662ec17c19314ec96540d18edd504,,0.00
+137509,vinayakray19,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:27Z,Open,FALSE,kubernetes/Kubernetes,d6b9ebe37885a5972b4f5fb9876c6500e8e452ec,,0.00
+137807,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:27Z,Open,FALSE,kubernetes/Kubernetes,93de120edff5c1cdb4702ecba1ebf0d41f3ee27f,,0.00
+136935,Troy Chiu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:27Z,Open,FALSE,kubernetes/Kubernetes,44abd47178ab9d7cf5af8fb3ad918c4c490d2012,,0.00
+137185,Ludo van Orden,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:27Z,Open,FALSE,kubernetes/Kubernetes,7fdc91205b1d6085b6b661f38f2d2300210fcf19,,0.00
+137806,Paco Xu,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:27Z,Open,FALSE,kubernetes/Kubernetes,3851c16adc9266ca26876d62ffba84d226f9517e,,0.00
+137508,vinayakray19,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:27Z,Open,FALSE,kubernetes/Kubernetes,596aa63c0a0504def4d9704abc3e5604526e2776,,0.00
+137805,iomarsayed,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:28Z,Open,FALSE,kubernetes/Kubernetes,b2c5a1c3728e2fd19effbaa4e65fa552ba4db49c,,0.00
+137507,Harshal Patil,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:28Z,Open,FALSE,kubernetes/Kubernetes,87c35d3bccbadaf5b0f19a4c2ee1924e04b8a28b,,0.00
+136934,Troy Chiu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:28Z,Open,FALSE,kubernetes/Kubernetes,7f46af0151a5e278857d15baef93166c7f796636,,0.00
+137804,Maciej Skoczeń,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:28Z,Open,FALSE,kubernetes/Kubernetes,5e07560178b67b763f77a6da9755e305b30c3235,,0.00
+137506,vinayakray19,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:28Z,Open,FALSE,kubernetes/Kubernetes,7939e44c54c03510540c2fed9374ae294771ca96,,0.00
+137505,vinayakray19,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:28Z,Open,FALSE,kubernetes/Kubernetes,ab6977a166dcd0f902593313524ba5aef33af964,,0.00
+136933,杨军10092085,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:29Z,Open,FALSE,kubernetes/Kubernetes,966f9911205090766b85561ad52dabf8fecc9565,,0.00
+137801,Babur Ayanlar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:29Z,Open,FALSE,kubernetes/Kubernetes,acd13495a9ff6ffbc33bacebf219a8f34dd4f72e,,0.00
+137504,root,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:29Z,Open,FALSE,kubernetes/Kubernetes,1b95742677fb7fb54f6b93832a80b9b0afdaa046,,0.00
+137800,Maciej Skoczeń,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:29Z,Open,FALSE,kubernetes/Kubernetes,38f536c71349a1dd314713465395e2dd96fc4031,,0.00
+137502,vinayakray19,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:29Z,Open,FALSE,kubernetes/Kubernetes,94806cea84da89d8246c8da5f236d96b88087282,,0.00
+137799,Maciej Skoczeń,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:30Z,Open,FALSE,kubernetes/Kubernetes,47fe3d2ced41b817cf0f6dd5cd93c239162efb87,,0.00
+137501,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:30Z,Open,FALSE,kubernetes/Kubernetes,117df3de4ded942b098574de04f2dd4ca71b1614,,0.00
+136930,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:30Z,Open,FALSE,kubernetes/Kubernetes,0052ccaadf71fe43824ded539daf8db51d4b1fc7,,0.00
+137499,root,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:30Z,Open,FALSE,kubernetes/Kubernetes,288b494bad6599a1969e60be2fbf9e301ddb9406,,0.00
+137796,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:30Z,Open,FALSE,kubernetes/Kubernetes,20dff1b83fe2e1826c2a253e4a7299aa35ae5bad,,0.00
+137497,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:30Z,Open,FALSE,kubernetes/Kubernetes,dd32d7c324b97d259b99c1464802d9e3ca706a94,,0.00
+137795,Tsubasa Watanabe,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:30Z,Open,FALSE,kubernetes/Kubernetes,57e649ae03c3e72236746924889dbb982d12825d,,0.00
+137496,Lukas Hoehl,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:31Z,Open,FALSE,kubernetes/Kubernetes,83563a38ca207256602bf3e486a058eadf5ef347,,0.00
+137794,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:31Z,Open,FALSE,kubernetes/Kubernetes,bf0c3b907af6bb2e4830466483a9bd5897d0dc1e,,0.00
+137495,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:31Z,Open,FALSE,kubernetes/Kubernetes,56e0565c113107bdea398b075aba5bdef43489ed,,0.00
+137791,sivchari,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:31Z,Open,FALSE,kubernetes/Kubernetes,dc607d1908fdafcefd943f40c8a7b43996fc43aa,,0.00
+137494,Wei Fu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:31Z,Open,FALSE,kubernetes/Kubernetes,2634261c175cf1c5960a808708728fb51df9f8ed,,0.00
+137790,philhuan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:32Z,Open,FALSE,kubernetes/Kubernetes,ce9df0b9e994a066a8a4c8cf35018f1825a5fd52,,0.00
+137493,root,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:32Z,Open,FALSE,kubernetes/Kubernetes,fa25cf5b58bc69cfcbbdde05b6930118a9057aef,,0.00
+137492,ChengHao Yang,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:32Z,Open,FALSE,kubernetes/Kubernetes,1360b939cf0dd07e4280d22c79c42d5fd86cefbb,,0.00
+137489,Ania Borowiec,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:32Z,Open,FALSE,kubernetes/Kubernetes,dd31537e011a316b5e46d0aa801890069a0397a5,,0.00
+137789,yongruilin,50,StructuralSlop,FALSE,10,,,0.0000,20,2026-03-31T09:28:33Z,Open,FALSE,kubernetes/Kubernetes,0644913cedab56596f145d1c533bce6823d9ea7b,,0.00
+136929,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:33Z,Open,FALSE,kubernetes/Kubernetes,2371267d2f210ab1081e984d1cdeb39ec3c5e85b,,0.00
+137788,Bryant Biggs,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:33Z,Open,FALSE,kubernetes/Kubernetes,0e6d43311bd2ae929eac3a0f9771e8967678db25,,0.00
+137488,vshkrabkov,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:33Z,Open,FALSE,kubernetes/Kubernetes,008689a0659275b47ebabf45c2c43380677a23a7,,0.00
+137787,Bryant Biggs,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:34Z,Open,FALSE,kubernetes/Kubernetes,ddc2d869614240b9d23bbf06a55a8fffa9e6011b,,0.00
+136928,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:34Z,Open,FALSE,kubernetes/Kubernetes,2257cdc41328e1935cd21a0f4fad93e5a6463639,,0.00
+137183,Ludo van Orden,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:34Z,Open,FALSE,kubernetes/Kubernetes,011b0086d72d239b5b1d3bc711846d6fa0a097b7,,0.00
+137785,Nour,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:34Z,Open,FALSE,kubernetes/Kubernetes,9570a0c4f6c51c34278d20284304fb405bfd0d81,,0.00
+137485,Md Abu Sayeed,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:34Z,Open,FALSE,kubernetes/Kubernetes,e8df4fb367e3172392e10b989a59b5ef983ca69f,,0.00
+136927,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:34Z,Open,FALSE,kubernetes/Kubernetes,a15b558fd689e5d012f58ce22c943600b61a532a,,0.00
+137482,Aman Shrivastava,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:34Z,Open,FALSE,kubernetes/Kubernetes,fca622943b8d1ded153b192ef90353b94b538cd4,,0.00
+137182,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:34Z,Open,FALSE,kubernetes/Kubernetes,a401451df895a20286968e7e2b235ee48d0e0449,,0.00
+137481,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:35Z,Open,FALSE,kubernetes/Kubernetes,f692e4e8f0eaadb606bd814cfae111eb77eab508,,0.00
+137784,Damien Grisonnet,40,StructuralSlop,FALSE,8,,,0.0000,20,2026-03-31T09:28:35Z,Open,FALSE,kubernetes/Kubernetes,59ea61077f6d20408b861393b73a2baf9f7a794c,,0.00
+137478,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:35Z,Open,FALSE,kubernetes/Kubernetes,0a16dcfc8ab61fa126a47f2e31a750b2dfa16649,,0.00
+137783,Monis Khan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:35Z,Open,FALSE,kubernetes/Kubernetes,7052e379e4389ece3ebd321ce88b68a05b8fd2b8,,0.00
+136926,XMansor,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:35Z,Open,FALSE,kubernetes/Kubernetes,db58053f541e353d6bcd1807bdac80cbc96bdf3f,,0.00
+137181,Marek Siarkowicz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:35Z,Open,FALSE,kubernetes/Kubernetes,4f4f80122ee8b40dfa9ef2b33e2d4540b632f258,,0.00
+137781,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:35Z,Open,FALSE,kubernetes/Kubernetes,34c6060a379f758a41a3873aef3270b4baadf49a,,0.00
+137477,Guna K Kambalimath,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:35Z,Open,FALSE,kubernetes/Kubernetes,4871e3564c8f83097da1895461e3be6a419c08b0,,0.00
+136925,Michael Aspinwall,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:36Z,Open,FALSE,kubernetes/Kubernetes,718ebb6dfc7a5a64ee17821a0de177e3a1eb11f0,,0.00
+137780,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:36Z,Open,FALSE,kubernetes/Kubernetes,56cd8b2fc61569cd937431fea0416b86789b598b,,0.00
+137476,Brian Pursley,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:36Z,Open,FALSE,kubernetes/Kubernetes,7a3c7ebcfd47b8f96fb591c37a4f633581290de6,,0.00
+137177,Adrian Moisey,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:36Z,Open,FALSE,kubernetes/Kubernetes,130641d6fd3906ce5b4c3c7cb68e6a889bb266c3,,0.00
+137779,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:36Z,Open,FALSE,kubernetes/Kubernetes,cdf6cdde08f0f1ec9ce5cde35e55295dd723c608,,0.00
+137475,Troy Chiu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:36Z,Open,FALSE,kubernetes/Kubernetes,1d2165b29caffe95a1f06b5d4729c5fbaa32f495,,0.00
+136924,Troy Chiu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:36Z,Open,FALSE,kubernetes/Kubernetes,2c24530782f529b302b28e3f9953b4f7f524b7f9,,0.00
+137778,Ayato Tokubi,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:36Z,Open,FALSE,kubernetes/Kubernetes,d3056cb0b7fc08420e8e833ae451b19f5204cc73,,0.00
+137474,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:36Z,Open,FALSE,kubernetes/Kubernetes,aa9d704fb8a719d25e949011b88458c6d2716f3e,,0.00
+137777,HirazawaUi,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:37Z,Open,FALSE,kubernetes/Kubernetes,a9303fcf1286ffeda3ea2a02b55933e3eb738ace,,0.00
+137176,Johannes Würbach,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:37Z,Open,FALSE,kubernetes/Kubernetes,6a5abd3edfadb002493a0a5a96dc3cb1c13eee16,,0.00
+136923,Joe Betz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:37Z,Open,FALSE,kubernetes/Kubernetes,bce392d1a7dbbe1112d8113ec6539826bfdfcdca,,0.00
+137473,Joe Betz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:37Z,Open,FALSE,kubernetes/Kubernetes,a8c551e627aa55ae602d7c98fcd3316a652b882f,,0.00
+137776,azrsh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:37Z,Open,FALSE,kubernetes/Kubernetes,506d57af1bcc76741017c581397ec42c476ebb29,,0.00
+137472,Brian Pursley,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:37Z,Open,FALSE,kubernetes/Kubernetes,a3d47d0b260cb6fd3998aad463ef69b025a25efb,,0.00
+137775,Maciej Skoczeń,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:37Z,Open,FALSE,kubernetes/Kubernetes,19eeddaa92380f2fe4515b8d9282cdc81e024afc,,0.00
+137175,Adrian Moisey,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:37Z,Open,FALSE,kubernetes/Kubernetes,a3bf19813cf8da5cf99a642d94418b404d56df25,,0.00
+136921,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:37Z,Open,FALSE,kubernetes/Kubernetes,550cc8645bedcc8b187e0ebeb52ead29d5631a32,,0.00
+137773,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:37Z,Open,FALSE,kubernetes/Kubernetes,f9c3cd9db4504a8b78799f632f0633681a016130,,0.00
+137174,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:38Z,Open,FALSE,kubernetes/Kubernetes,adbf7dee82142dbf47f3b2cb8466fbf3f548dc09,,0.00
+137471,Tim Allclair,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:38Z,Open,FALSE,kubernetes/Kubernetes,c356602cb1125094dd41b6e088295c2c1c31df7e,,0.00
+137772,Lalit Chauhan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:38Z,Open,FALSE,kubernetes/Kubernetes,996585656cb48cb32b5aac3e33b5d1b8fa198fe7,,0.00
+137173,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:38Z,Open,FALSE,kubernetes/Kubernetes,8f48e83df77499f061545fea93615b3963c226d9,,0.00
+137470,Brian Pursley,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:38Z,Open,FALSE,kubernetes/Kubernetes,37257404a56bfe609b43d9969933a2d9d478a5d7,,0.00
+136920,Tzu-Chien Yu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:38Z,Open,FALSE,kubernetes/Kubernetes,5e0c9450f62b9b24eeebd910f3f310533441c6d0,,0.00
+137466,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:38Z,Open,FALSE,kubernetes/Kubernetes,07705a5de7fe084a582a083efaf725d3283d08af,,0.00
+137172,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:38Z,Open,FALSE,kubernetes/Kubernetes,6e6efbce27b50e55cf31debc1d7eabd7c29cf8dc,,0.00
+136853,Zhijun,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:38Z,Open,FALSE,kubernetes/Kubernetes,79b78805791800b9ab25d18cdf3b781c44feb43e,,0.00
+136913,Jan Safranek,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:39Z,Open,FALSE,kubernetes/Kubernetes,7d68b9b996331564eab75f4ab7ba0e30db6a0a96,,0.00
+137465,Benjamin Elder,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:39Z,Open,FALSE,kubernetes/Kubernetes,df8b5e40a5a9781f00c0dc3ffdccc3feeb15dd81,,0.00
+137171,Jordan Liggitt,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:39Z,Open,FALSE,kubernetes/Kubernetes,4ab6ae2a59e747168c4cef9b814cdfc4974ca888,,0.00
+136851,Jiefeng Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:39Z,Open,FALSE,kubernetes/Kubernetes,b738ae6d97de0d9a9f743c904a377942104b62fe,,0.00
+137170,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:39Z,Open,FALSE,kubernetes/Kubernetes,ad60a2d291cfae6f9b8f5f1db487591198d08308,,0.00
+136912,Daniel Fajmon,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:39Z,Open,FALSE,kubernetes/Kubernetes,b0919d81a0c8c1f002a28797e701f66901c6a76b,,0.00
+137464,helayoty,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:39Z,Open,FALSE,kubernetes/Kubernetes,f4cc947e410cda29c4e9a5d8fb4e8d2ac064d7e3,,0.00
+136849,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:40Z,Open,FALSE,kubernetes/Kubernetes,d9cf181fe0f398a38a0b9a2f2f3bd88d59a64b88,,0.00
+137169,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:40Z,Open,FALSE,kubernetes/Kubernetes,219c13ae9478287f42fc99218fdc32e0ae916ec1,,0.00
+136911,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:40Z,Open,FALSE,kubernetes/Kubernetes,0511a756853a6e3f7569cbf1ab96593831c2a77e,,0.00
+137463,Joe Betz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:40Z,Open,FALSE,kubernetes/Kubernetes,248610965c32f280499372be99a79d5e509208f5,,0.00
+137168,Adrian Moisey,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:40Z,Open,FALSE,kubernetes/Kubernetes,419960798ab250639ebec363e349804753654c1c,,0.00
+137462,Jon Huhn,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:40Z,Open,FALSE,kubernetes/Kubernetes,e52fe3b2fb2c99f09e4281c61de16cdbda4c2ea2,,0.00
+136848,Ignoramuss,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:40Z,Open,FALSE,kubernetes/Kubernetes,e760fe4e5febe433fe2fbd2dd21086404ea33bd7,,0.00
+136909,shwetha-s-poojary,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:40Z,Open,FALSE,kubernetes/Kubernetes,019f68be5c40127a8d71b5669e36d543ab19ee7f,,0.00
+137461,ahmedharabi,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:41Z,Open,FALSE,kubernetes/Kubernetes,a0dee17c1dcb38c64e0cde782f5f0e4f79c74bb8,,0.00
+137167,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:41Z,Open,FALSE,kubernetes/Kubernetes,f28dc4139208e64fe2882cd44d548c25020f2e3a,,0.00
+136907,Antonio Ojea,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:41Z,Open,FALSE,kubernetes/Kubernetes,2cfc90672aa5373603850c7fee0ff04128524364,,0.00
+137460,Richa Banker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:41Z,Open,FALSE,kubernetes/Kubernetes,cd840a8ed34fed65bd3aa94c8aed3c5ff77060ca,,0.00
+137165,Sotiris Salloumis,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:41Z,Open,FALSE,kubernetes/Kubernetes,df5c17e1992e2cc9424123df3b854fdb746f95f5,,0.00
+136905,Ed Bartosh,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:41Z,Open,FALSE,kubernetes/Kubernetes,0fc147ed02a0056a1fa6e5e3cfae284b4804ef7c,,0.00
+137458,Natasha Sarkar,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:41Z,Open,FALSE,kubernetes/Kubernetes,926e9fc8b2627b351e7713d4db8afd27c8903f00,,0.00
+137457,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:42Z,Open,FALSE,kubernetes/Kubernetes,595f1330b1db345f4b79f458d4d8527ec7f88be2,,0.00
+137164,mehrdadbn9,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:42Z,Open,FALSE,kubernetes/Kubernetes,e7674f340534bb88421b5387b24035c50a91f87a,,0.00
+136847,liyuerich,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:42Z,Open,FALSE,kubernetes/Kubernetes,6a27aaec58455194ef3fd4ddab230c239e44d1ef,,0.00
+136904,Matteo Fari,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:42Z,Open,FALSE,kubernetes/Kubernetes,9c698b2eac95a31f0a7a1da4ab7733acb9f6706a,,0.00
+137456,Jordan Liggitt,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:42Z,Open,FALSE,kubernetes/Kubernetes,0d0b727988e3ec8122758128622f6c2f092425b4,,0.00
+137163,Test User,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:42Z,Open,FALSE,kubernetes/Kubernetes,35ec00a4118b3c0c8170b6f9f469ea4d8c932694,,0.00
+136846,carlory,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:43Z,Open,FALSE,kubernetes/Kubernetes,bd31a168fd5f56bb1b5a025e313946c6cc224fb0,,0.00
+137455,Cara Yao,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:43Z,Open,FALSE,kubernetes/Kubernetes,3d4fc8d3db985046ecdbc2f87cf091f5179aaf14,,0.00
+136845,Darshan Murthy,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:43Z,Open,FALSE,kubernetes/Kubernetes,0dd7cb2e3b391b4ecb3c905b9312d9da3b1440cc,,0.00
+137162,Antonio Ojea,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:43Z,Open,FALSE,kubernetes/Kubernetes,620d7f352fb2a378646aa8c42c622e92a5edf12e,,0.00
+137454,Peter Hunt,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:43Z,Open,FALSE,kubernetes/Kubernetes,389825754c8d3fe4292c38facc0bbb80ec8efdfd,,0.00
+137453,Adel Abouchaev,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:43Z,Open,FALSE,kubernetes/Kubernetes,1a49c37b77acb7179e455009e7cf2a9fd8641f5f,,0.00
+137161,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:44Z,Open,FALSE,kubernetes/Kubernetes,103b8a6ebba4dded29671f14cf6b8a0c396c9b43,,0.00
+137451,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:44Z,Open,FALSE,kubernetes/Kubernetes,c8826e0d235fde75d02643bd700179ed79897ad6,,0.00
+136844,Ignoramuss,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:44Z,Open,FALSE,kubernetes/Kubernetes,d0c3d7f0f2fba9cefc5f7018466e6f9807fb9460,,0.00
+136812,Ryan Brewster,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:44Z,Open,FALSE,kubernetes/Kubernetes,11c6f8c7c88a52785a83aa0a3291b0d0bb72abbf,,0.00
+136843,Ignoramuss,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:44Z,Open,FALSE,kubernetes/Kubernetes,43e39a79676c8d580e8114f3bea3ac3ced9eb3a5,,0.00
+137160,Sumit Solanki,10,StructuralSlop,FALSE,0,antipattern:ncd_anomaly,,0.0000,20,2026-03-31T09:28:44Z,Open,FALSE,kubernetes/Kubernetes,b437328aaf32e7d52ddf4873868735088ebf7902,,0.00
+137157,Babak Salamat,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:45Z,Open,FALSE,kubernetes/Kubernetes,39560700da10121501f6d1777a03bee64e388010,,0.00
+136842,Shashwat Raj,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:45Z,Open,FALSE,kubernetes/Kubernetes,2d59108432e95ae09a7401d2a8e17714dfad7e83,,0.00
+136903,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:45Z,Open,FALSE,kubernetes/Kubernetes,bd399917375d2a1d77c04f8dfd67a67301af9721,,0.00
+136811,pranshul gupta,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:28:45Z,Open,FALSE,kubernetes/Kubernetes,e95a171d787da120abe98b4c1bbbf5f5cdacbbab,,0.00
+136840,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:46Z,Open,FALSE,kubernetes/Kubernetes,7883039b31d1fdf8addad0c1981cac2efd0df449,,0.00
+136810,Bryce Palmer,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:46Z,Open,FALSE,kubernetes/Kubernetes,c6442f46e26dcbe6e3bff6a6c0f800ea4378cdb6,,0.00
+136839,justinsb,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:46Z,Open,FALSE,kubernetes/Kubernetes,25e0e0c835e1613784a94d59a9fe9e3bafbb6cfd,,0.00
+137156,riteshr19,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:46Z,Open,FALSE,kubernetes/Kubernetes,e3a6da2e8c969003546755816d7f89d015215ed5,,0.00
+136808,Nour,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:47Z,Open,FALSE,kubernetes/Kubernetes,dde1c5d8a6ab37644da82a978c3a43282ca6d51d,,0.00
+136838,justinsb,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:47Z,Open,FALSE,kubernetes/Kubernetes,1d0282872faf377ca88e8169103bb85c0d0e5bb1,,0.00
+137155,Aaron Prindle,35,StructuralSlop,FALSE,5,antipattern:ncd_anomaly,,0.0000,20,2026-03-31T09:28:48Z,Open,FALSE,kubernetes/Kubernetes,11b200dde4796834dd0a9ecb542bdc1241f4976c,,0.00
+136806,dumko2001,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:48Z,Open,FALSE,kubernetes/Kubernetes,b991fcab5cff6ed22e6544b45eb60369add144ba,,0.00
+136833,Zhijun,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:48Z,Open,FALSE,kubernetes/Kubernetes,40ac73f693403963bc63fe88e3b2cdcd0d3b6090,,0.00
+137154,ndixita,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:48Z,Open,FALSE,kubernetes/Kubernetes,adb941b60a8bc5d329b8cd7afed5bdd81a971c9f,,0.00
+137153,David Yu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:49Z,Open,FALSE,kubernetes/Kubernetes,b37ef45c9f0b13ed0ab9abf855408f312dc54314,,0.00
+137152,JeonMinSu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:50Z,Open,FALSE,kubernetes/Kubernetes,2821f81a74b8ce6222763777b523c0202da8d742,,0.00
+136803,wathmal96,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:50Z,Open,FALSE,kubernetes/Kubernetes,082c175881dc8dc72b873a0722ead4a5d4aa37c4,,0.00
+137150,Kevin Torres,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:51Z,Open,FALSE,kubernetes/Kubernetes,33d05e3c443e66ce73779d0312e86e06b2a676dd,,0.00
+136802,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:51Z,Open,FALSE,kubernetes/Kubernetes,ad7c5fda15224b35d92e0aeb6737e296a69fab91,,0.00
+137149,Carter McKinnon,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:51Z,Open,FALSE,kubernetes/Kubernetes,0f3b53725f7b5026784d2052836826c0da9b6b20,,0.00
+137147,haojiwu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:52Z,Open,FALSE,kubernetes/Kubernetes,ef30ab659e7b7949b2637dcc172ad9ba3a274aa4,,0.00
+137146,George Angel,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:52Z,Open,FALSE,kubernetes/Kubernetes,4413555fb8a950ae0918578af596522fb9398c14,,0.00
+137145,Mark Liu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:53Z,Open,FALSE,kubernetes/Kubernetes,20696e1f896b4fb013248fdb919a55e6eea75eef,,0.00
+136902,Joe Betz,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:28:53Z,Open,FALSE,kubernetes/Kubernetes,8184dd6886027a27404bafa149ef2c56cb439d59,,0.00
+137144,PR Hunter,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:53Z,Open,FALSE,kubernetes/Kubernetes,761e5771eb66311efbffaa11cd923a7059598ea1,,0.00
+136801,wathmal96,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:53Z,Open,FALSE,kubernetes/Kubernetes,8b3d4347df5677d32e4b30a20ec7eafa0ba886e5,,0.00
+136901,Penghao,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:53Z,Open,FALSE,kubernetes/Kubernetes,e3f7eb38facc9b77a7a748d49b67916865faa698,,0.00
+136800,Kubernetes Prow Robot,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:53Z,Open,FALSE,kubernetes/Kubernetes,734aeb836d7faa6b3891ecef4c7bcafcbeae14b8,,0.00
+136900,pranshul gupta,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:54Z,Open,FALSE,kubernetes/Kubernetes,a3928d5370f95ab6ac1dfad478b013dbc14e3a53,,0.00
+137143,Harshal Patil,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:54Z,Open,FALSE,kubernetes/Kubernetes,922a347f644c49d6844078d69f2234ee85036df3,,0.00
+136799,Omer Aplatony,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:54Z,Open,FALSE,kubernetes/Kubernetes,d712e0e99c2226206b774c700547a8fc334ecbe4,,0.00
+136898,carlory,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:54Z,Open,FALSE,kubernetes/Kubernetes,8eb3b652229defa6b2248e574864489867d18a0f,,0.00
+137141,Harshal Patil,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:55Z,Open,FALSE,kubernetes/Kubernetes,3fde5001d7b904978f7199a2f1cb36fbd404af11,,0.00
+136798,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:55Z,Open,FALSE,kubernetes/Kubernetes,8518a8bcfa539f9bf8e9b91b51345d768759bd26,,0.00
+136832,Joe Betz,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:28:55Z,Open,FALSE,kubernetes/Kubernetes,85056980d727a383afd15d84814eb435487de737,,0.00
+136896,Aaron Prindle,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:55Z,Open,FALSE,kubernetes/Kubernetes,5f3bb4a434277a4fd03788c59716734beb11d03f,,0.00
+137140,Nitesh Garg,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:55Z,Open,FALSE,kubernetes/Kubernetes,a4c074d1902994cb13ca232e726825da3c84ae5e,,0.00
+136797,Aleksander Mistewicz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:55Z,Open,FALSE,kubernetes/Kubernetes,655c50fd30bcc2f7344325436bb5eb22bc39541c,,0.00
+136830,Yuvraj Singh Bhadoria,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:55Z,Open,FALSE,kubernetes/Kubernetes,23c9a47c51b0e561fc30e7cf885c0a2fa0f24c6d,,0.00
+136895,Jens-Uwe Walther,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:56Z,Open,FALSE,kubernetes/Kubernetes,b7bd70192397c5d52c18a5f85e87cec66ccc9a9f,,0.00
+137139,Maciej Wyrzuc,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:56Z,Open,FALSE,kubernetes/Kubernetes,314d92f535b217d5a9490cbcd8156a8c34c25a0a,,0.00
+136796,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:56Z,Open,FALSE,kubernetes/Kubernetes,72ef5b34a8a9fe0350072e2b53d838272f97ed2f,,0.00
+136829,Mujib Ahasan,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:56Z,Open,FALSE,kubernetes/Kubernetes,4619fd3334aa971ee19265e08e55fb674ee10b35,,0.00
+136827,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:57Z,Open,FALSE,kubernetes/Kubernetes,af5741da5fcc29dc32c88ee576d0ef59b95ce9f3,,0.00
+137138,Harshal Patil,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:57Z,Open,FALSE,kubernetes/Kubernetes,bee62661ba95dc91f55f63d4794c071c82390118,,0.00
+136826,Alvaro Aleman,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:57Z,Open,FALSE,kubernetes/Kubernetes,f59cfe60ef2063e2383ebef416f9da05196903d6,,0.00
+136795,pranshul gupta,5,StructuralSlop,FALSE,1,,,0.0000,20,2026-03-31T09:28:57Z,Open,FALSE,kubernetes/Kubernetes,6dadcb3013772ee89c9c9578a95b5e39ac0e146a,,0.00
+136825,Yashasvi Misra,0,Necrotic,FALSE,0,backlog:SEMANTIC_NULL,,0.2000,20,2026-03-31T09:28:58Z,Open,FALSE,kubernetes/Kubernetes,af51ccb68312520ac83300b9af76244c3b0de9d5,,0.00
+136793,yongruilin,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:58Z,Open,FALSE,kubernetes/Kubernetes,33dec2246fb5e002bf2feb175a2ba1615dd43b8f,,0.00
+136824,Christian Nuss,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:58Z,Open,FALSE,kubernetes/Kubernetes,33ebd41b2c1abdc03beabd9ccff3428a8fd46473,,0.00
+136792,Rodrigo Campos,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:58Z,Open,FALSE,kubernetes/Kubernetes,b0e38172991d380505302fe3238dacdf436e0ac5,,0.00
+136822,pranshul gupta,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:59Z,Open,FALSE,kubernetes/Kubernetes,c58755863c24a4000dabe95d03953e0c7b86cbf1,,0.00
+136893,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:28:59Z,Open,FALSE,kubernetes/Kubernetes,914bab923abd55441120a4ac6a964fbc5c820262,,0.00
+136821,Francesco Romani,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:00Z,Open,FALSE,kubernetes/Kubernetes,ba040702865213117c9ac6ab2466c1d090a5f904,,0.00
+136791,Neeraj Krishna Gopalakrishna,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:00Z,Open,FALSE,kubernetes/Kubernetes,75a1270a13a702796d9f415daefacbd232bfd634,,0.00
+136892,koba1t,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:01Z,Open,FALSE,kubernetes/Kubernetes,656c0893a891c3065f5e85ab077f2eee891b33a0,,0.00
+136820,Davanum Srinivas,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:01Z,Open,FALSE,kubernetes/Kubernetes,077dfc6175e95d6b653580823a6125d1610f5b6e,,0.00
+136790,qiuxue,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:01Z,Open,FALSE,kubernetes/Kubernetes,a0cc80ba93f425953e1c3594177f3b4e3321ae12,,0.00
+136891,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:01Z,Open,FALSE,kubernetes/Kubernetes,74f701ecc8ae6f232ad7fa62d7abb46266c829bb,,0.00
+136787,Taahir Ahmed,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:02Z,Open,FALSE,kubernetes/Kubernetes,83e774264c4fb2fe977522b42f59e1b0a1c013c3,,0.00
+136818,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:02Z,Open,FALSE,kubernetes/Kubernetes,c8b35dda8e7df801fef1bd0ce726460cc6aa6b45,,0.00
+136889,Max Neverov,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:02Z,Open,FALSE,kubernetes/Kubernetes,9528d150c2b3a26cf189522d55a35b5f26620a68,,0.00
+136817,Alessio Attilio,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:02Z,Open,FALSE,kubernetes/Kubernetes,8ed40e7ae71a3484b969f5de5d83e44594606b32,,0.00
+136781,Austin Abro,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:02Z,Open,FALSE,kubernetes/Kubernetes,48a3fe5debf5da012dd22b6882f8968e2de85ad6,,0.00
+136888,Lubomir I. Ivanov,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:03Z,Open,FALSE,kubernetes/Kubernetes,aa082ab17488d830ada642a9bdf3ca47a2073e5f,,0.00
+136816,Damiano Donati,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:03Z,Open,FALSE,kubernetes/Kubernetes,5e9056fe3507d1f4ec28c431c64b0cf5db67122a,,0.00
+136779,arcceus,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:03Z,Open,FALSE,kubernetes/Kubernetes,071fff875940f13929b3ae26b442033c2bd35c04,,0.00
+136815,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:03Z,Open,FALSE,kubernetes/Kubernetes,2ac7de24d05d5618a90fce4d99a6e77039fc4cef,,0.00
+136778,Jefftree,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:03Z,Open,FALSE,kubernetes/Kubernetes,c063acdb16576a7950eac82f59388786c3f1c3d5,,0.00
+136886,JaeguKim,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:04Z,Open,FALSE,kubernetes/Kubernetes,cf3038fa16f3668bc6305dee8102df3a3a56ca31,,0.00
+136777,Omer Aplatony,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:04Z,Open,FALSE,kubernetes/Kubernetes,201fe11b0398a4d66dcdc378e39a09ca040dce1b,,0.00
+136814,Terry Tao,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:04Z,Open,FALSE,kubernetes/Kubernetes,7702b7d2b285836a2318cb9370e9d793f0d1d84e,,0.00
+136776,Yakir Shriker,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:05Z,Open,FALSE,kubernetes/Kubernetes,9002884148e831ed7dfcfa342a774867dbddcfa0,,0.00
+136774,carlory,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:05Z,Open,FALSE,kubernetes/Kubernetes,643fbf2b233364ad8fdad13f0aeb71525fd763f7,,0.00
+136775,Mads Jensen,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:05Z,Open,FALSE,kubernetes/Kubernetes,ae8838f58a5859c33f2443b7df8a4bc525fde95b,,0.00
+136773,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:05Z,Open,FALSE,kubernetes/Kubernetes,d8eb08e788b723ae71d9e05845b48213652aa3f9,,0.00
+136771,Shivam Wayal,10,StructuralSlop,FALSE,2,,,0.0000,20,2026-03-31T09:29:06Z,Open,FALSE,kubernetes/Kubernetes,e8be9276eb6f5b07f38f0068ccaad933f0a49374,,0.00
+136772,Zhijun,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:06Z,Open,FALSE,kubernetes/Kubernetes,4e9d5749cdc7f4b47ebeea152c43dddb9a99bf2a,,0.00
+137137,vshkrabkov,280,StructuralSlop,FALSE,50,antipattern:ncd_anomaly (x3),,0.0000,20,2026-03-31T09:29:06Z,Open,FALSE,kubernetes/Kubernetes,ad34be0d3ad1124184de382c18e586a901914ddf,,0.00
+137136,kita456,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:07Z,Open,FALSE,kubernetes/Kubernetes,30ce233ff0a9f779f8286b62f09da14b2a9d0642,,0.00
+137134,Adrian Moisey,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:07Z,Open,FALSE,kubernetes/Kubernetes,278cdba56ef1d2cd833ffa4707a521fc83ca2af1,,0.00
+137131,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:07Z,Open,FALSE,kubernetes/Kubernetes,8c9b2153e186c7d6e7701d0b57a1a8c485e56512,,0.00
+136868,Rodrigo Campos,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:08Z,Open,FALSE,kubernetes/Kubernetes,546c987bd2b5f2904cfc125edcb2266370f8f436,,0.00
+136856,Patrick Ohly,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:08Z,Open,FALSE,kubernetes/Kubernetes,2238a336551fa537388e5b013ad9fae2c56e9eb2,,0.00
+136855,Arda Güçlü,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:08Z,Open,FALSE,kubernetes/Kubernetes,d1bdafe7bd83434f67d61b63f19a4b7895b5b63b,,0.00
+137130,Paco Xu,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:12Z,Open,FALSE,kubernetes/Kubernetes,88ac9c546cd5eb95d7345d1d4336b11893905997,,0.00
+137129,Dan Winship,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:12Z,Open,FALSE,kubernetes/Kubernetes,cf1db1645019861a18054c53911081284febf10c,,0.00
+137128,Bartosz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:13Z,Open,FALSE,kubernetes/Kubernetes,2fdc0322735bf45faded9e61d049b562f4f0abd7,,0.00
+136854,Joe Betz,0,Boilerplate,FALSE,0,,,0.0000,0,2026-03-31T09:29:13Z,Open,FALSE,kubernetes/Kubernetes,949a91d4b09a13232458891a8eb5f17f9605b0ea,,0.00

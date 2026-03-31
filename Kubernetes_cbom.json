@@ -1,0 +1,2553 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [],
+  "metadata": {
+    "component": {
+      "name": "Kubernetes",
+      "type": "application"
+    },
+    "timestamp": "2026-03-31T09:29:17Z",
+    "tools": [
+      {
+        "name": "janitor",
+        "vendor": "The Janitor",
+        "version": "8.8.1"
+      }
+    ]
+  },
+  "serialNumber": "urn:uuid:12605867-e6d8-4041-96be-e044bf680b2c",
+  "specVersion": "1.5",
+  "version": 1,
+  "vulnerabilities": [
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138109"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138109",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137127"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137127",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138107"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138107",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137447"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137447",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137446"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137446",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137444"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137444",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137116"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137116",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137418"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137418",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138091"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138091",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137754"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137754",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137106"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly|antipattern:ncd_anomaly|antipattern:ncd_anomaly",
+      "id": "JANITOR-137106",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138086"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138086",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138081"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138081",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138080"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138080",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138078"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138078",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137743"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137743",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137095"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137095",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138077"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly",
+      "id": "JANITOR-138077",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138070"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138070",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137731"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137731",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137720"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137720",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138052"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138052",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138050"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138050",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138047"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138047",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137713"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137713",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137077"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137077",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137396"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly|antipattern:ncd_anomaly",
+      "id": "JANITOR-137396",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138037"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138037",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138035"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138035",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137072"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137072",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137389"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137389",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137701"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137701",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137691"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137691",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137060"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137060",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138027"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138027",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137361"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137361",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137677"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137677",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137050"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly|antipattern:ncd_anomaly",
+      "id": "JANITOR-137050",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137673"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137673",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138025"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138025",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138023"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138023",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138021"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138021",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137334"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137334",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138018"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly|antipattern:ncd_anomaly|antipattern:ncd_anomaly",
+      "id": "JANITOR-138018",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138007"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138007",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138004"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly",
+      "id": "JANITOR-138004",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/138000"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-138000",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137310"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly",
+      "id": "JANITOR-137310",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137305"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137305",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137651"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137651",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137998"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137998",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137038"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly|antipattern:ncd_anomaly",
+      "id": "JANITOR-137038",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137033"
+        }
+      ],
+      "description": "security:tls_verification_bypass — `InsecureSkipVerify: true` disables TLS certificate verification entirely, enabling MitM attacks; see CVE-2022-27664, CVE-2023-29409; remove this field or set it to `false` (line=41)",
+      "id": "JANITOR-137033",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "critical",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137650"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137650",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137997"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137997",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137994"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137994",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137990"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137990",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137985"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137985",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137646"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137646",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137006"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137006",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137963"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137963",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137262"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137262",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137643"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137643",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137638"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137638",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137953"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137953",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137633"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly|antipattern:ncd_anomaly",
+      "id": "JANITOR-137633",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136984"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136984",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137259"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137259",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137917"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137917",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136983"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136983",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137910"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137910",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137892"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137892",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137258"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137258",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137582"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137582",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137249"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137249",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137879"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137879",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136976"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly|antipattern:ncd_anomaly|antipattern:ncd_anomaly",
+      "id": "JANITOR-136976",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137875"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137875",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137873"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137873",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137244"
+        }
+      ],
+      "description": "security:tls_verification_bypass — `InsecureSkipVerify: true` disables TLS certificate verification entirely, enabling MitM attacks; see CVE-2022-27664, CVE-2023-29409; remove this field or set it to `false` (line=3)",
+      "id": "JANITOR-137244",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "critical",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137571"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137571",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137238"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137238",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136967"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136967",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137229"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly",
+      "id": "JANITOR-137229",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137570"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137570",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137815"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137815",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137215"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly",
+      "id": "JANITOR-137215",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136958"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136958",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137809"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137809",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137529"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137529",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136957"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136957",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137525"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137525",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137515"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137515",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137514"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137514",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137808"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137808",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137511"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137511",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137510"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137510",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137806"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137806",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137506"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137506",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137505"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137505",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137502"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137502",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137499"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137499",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137493"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137493",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137789"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137789",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137784"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-137784",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137160"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly",
+      "id": "JANITOR-137160",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136811"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136811",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137155"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly",
+      "id": "JANITOR-137155",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136902"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136902",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136832"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136832",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136830"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136830",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136795"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136795",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136825"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136825",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "medium",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/136771"
+        }
+      ],
+      "description": "",
+      "id": "JANITOR-136771",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    },
+    {
+      "affects": [
+        {
+          "ref": "urn:cdx:Kubernetes:pr/137137"
+        }
+      ],
+      "description": "antipattern:ncd_anomaly|antipattern:ncd_anomaly|antipattern:ncd_anomaly",
+      "id": "JANITOR-137137",
+      "ratings": [
+        {
+          "method": "other",
+          "severity": "none",
+          "source": {
+            "name": "The Janitor"
+          }
+        }
+      ],
+      "source": {
+        "name": "The Janitor",
+        "url": "https://thejanitor.app"
+      }
+    }
+  ]
+}

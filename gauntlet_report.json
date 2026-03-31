@@ -1,0 +1,45 @@
+{
+  "gauntlet_root": "/home/ghrammr/dev/gauntlet",
+  "provenance": {
+    "exfiltration_ratio_pct": 0.0,
+    "total_egress_bytes_sent": 0,
+    "total_source_bytes_processed": 827013876,
+    "zero_upload_verified": true
+  },
+  "repositories": [
+    {
+      "antipatterns_found": 72,
+      "critical_threat_bounty_usd": 300,
+      "critical_threats_count": 2,
+      "dead_symbols_added": 1600,
+      "highest_pr": 138018,
+      "highest_score": 280,
+      "pr_count": 919,
+      "reclaimed_hours": 8.6,
+      "reclaimed_minutes": 516.0,
+      "repo_name": "Kubernetes",
+      "structural_slop_count": 70,
+      "total_actionable_intercepts": 115,
+      "total_ci_energy_saved_kwh": 11.5,
+      "total_economic_impact_usd": 2560,
+      "total_slop_score": 2690,
+      "zombie_dep_prs": 1
+    }
+  ],
+  "schema_version": "8.8.1",
+  "total_antipatterns": 72,
+  "total_prs": 919,
+  "total_repos": 1,
+  "total_slop_score": 2690,
+  "workslop": {
+    "actionable_intercepts": 115,
+    "critical_threat_bounty_usd": 300,
+    "critical_threats_count": 2,
+    "necrotic_count": 43,
+    "structural_slop_count": 70,
+    "total_ci_energy_saved_kwh": 11.5,
+    "total_economic_impact_usd": 2560,
+    "total_reclaimed_hours": 8.6,
+    "total_reclaimed_minutes": 516.0
+  }
+}
